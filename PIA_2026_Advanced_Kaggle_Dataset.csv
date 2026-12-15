@@ -1,0 +1,801 @@
+Flight_ID,Date,Month,Day_of_Week,Departure_City,Arrival_City,Route_Type,Aircraft_Type,Weather_Condition,Flight_Duration_Minutes,Passengers,Seat_Capacity,Load_Factor_%,Ticket_Price_USD,Revenue_USD,Delay_Minutes,Delay_Category,On_Time_Status,Fuel_Consumption_Liters,CO2_Emissions_kg,Customer_Feedback,Customer_Rating
+PK-100,2025-02-18,February,Tuesday,Karachi,Quetta,Domestic,Boeing 737,Clear,110,84,160,52.5,238,19992,0,No Delay,On-Time,4900.3,12348.8,"Average service, nothing special.",3.9
+PK-101,2026-02-27,February,Friday,London,Doha,International,Boeing 777,Clear,779,314,390,80.51,759,238326,0,No Delay,On-Time,82833.9,208741.4,Standard flight experience.,4.0
+PK-102,2025-12-24,December,Wednesday,London,Jeddah,International,Airbus A320,Cloudy,444,135,180,75.0,1378,186030,0,No Delay,On-Time,17990.1,45335.1,"Average service, nothing special.",4.8
+PK-103,2025-08-28,August,Thursday,Doha,Toronto,International,Boeing 777,Rain,521,291,390,74.62,845,245895,66,Moderate,Delayed,62523.5,157559.2,Flight was delayed and boarding was slow and frustrating.,2.1
+PK-104,2025-08-25,August,Monday,Multan,Islamabad,Domestic,ATR 72,Rain,107,55,70,78.57,185,10175,46,Moderate,Delayed,1582.2,3987.1,Flight was delayed and boarding was slow and frustrating.,2.4
+PK-105,2026-04-14,April,Tuesday,Islamabad,Lahore,Domestic,Boeing 737,Clear,108,106,160,66.25,232,24592,22,Minor,Delayed,4203.9,10593.8,"Average service, nothing special.",3.2
+PK-106,2025-02-16,February,Sunday,Quetta,Lahore,Domestic,ATR 72,Cloudy,83,57,70,81.43,276,15732,14,Minor,Delayed,1187.4,2992.2,Quick boarding and pleasant service throughout.,3.4
+PK-107,2026-01-16,January,Friday,Toronto,Quetta,International,Boeing 777,Storm,636,320,390,82.05,855,273600,66,Moderate,Delayed,73237.7,184559.0,Standard flight experience.,2.2
+PK-108,2025-04-21,April,Monday,Toronto,Lahore,International,Airbus A320,Clear,471,146,180,81.11,893,130378,0,No Delay,On-Time,21170.4,53349.4,"Great experience, clean cabin and comfortable seats.",4.1
+PK-109,2025-02-21,February,Friday,Quetta,Toronto,International,Airbus A320,Clear,640,178,180,98.89,1386,246708,7,Minor,Delayed,26923.6,67847.5,"Smooth flight and friendly crew, arrived on time.",4.0
+PK-110,2025-10-15,October,Wednesday,Dubai,Jeddah,International,Boeing 777,Rain,236,349,390,89.49,405,141345,58,Moderate,Delayed,26842.2,67642.3,Flight operated as scheduled.,3.2
+PK-111,2026-06-17,June,Wednesday,Dubai,Doha,International,Boeing 777,Cloudy,274,270,390,69.23,651,175770,32,Moderate,Delayed,30574.5,77047.7,Slow baggage handling and delayed arrival.,2.2
+PK-112,2026-02-06,February,Friday,Karachi,Lahore,Domestic,Boeing 737,Clear,116,132,160,82.5,100,13200,0,No Delay,On-Time,4617.1,11635.1,"Smooth flight and friendly crew, arrived on time.",3.8
+PK-113,2026-02-20,February,Friday,Jeddah,Quetta,International,Boeing 777,Clear,265,273,390,70.0,450,122850,0,No Delay,On-Time,28620.5,72123.7,Quick boarding and pleasant service throughout.,5.0
+PK-114,2026-01-27,January,Tuesday,Karachi,Toronto,International,Boeing 777,Rain,584,237,390,60.77,898,212826,30,Moderate,Delayed,65954.8,166206.1,Standard flight experience.,2.8
+PK-115,2026-03-06,March,Friday,Islamabad,Dubai,International,Airbus A320,Storm,172,121,180,67.22,452,54692,61,Moderate,Delayed,7978.6,20106.1,"Average service, nothing special.",2.7
+PK-116,2025-10-08,October,Wednesday,London,Quetta,International,Airbus A320,Clear,724,171,180,95.0,1254,214434,0,No Delay,On-Time,30075.5,75790.3,"Great experience, clean cabin and comfortable seats.",3.9
+PK-117,2025-03-11,March,Tuesday,London,Dubai,International,Airbus A320,Cloudy,519,92,180,51.11,805,74060,0,No Delay,On-Time,21316.5,53717.6,"Excellent flight, very helpful staff and efficient check-in.",4.8
+PK-118,2026-04-04,April,Saturday,London,Doha,International,Boeing 777,Rain,578,312,390,80.0,1186,370032,43,Moderate,Delayed,65051.4,163929.5,Flight operated as scheduled.,2.8
+PK-119,2025-09-03,September,Wednesday,London,Multan,International,Boeing 777,Fog,701,271,390,69.49,945,256095,43,Moderate,Delayed,85133.0,214535.2,Slow baggage handling and delayed arrival.,2.6
+PK-120,2025-10-01,October,Wednesday,Toronto,London,International,Boeing 777,Clear,573,335,390,85.9,792,265320,29,Minor,Delayed,60885.1,153430.5,"Wonderful journey, satisfied with the overall comfort.",3.8
+PK-121,2025-07-22,July,Tuesday,Peshawar,Doha,International,Airbus A320,Cloudy,151,111,180,61.67,338,37518,28,Minor,Delayed,6771.9,17065.2,Flight operated as scheduled.,4.3
+PK-122,2025-04-10,April,Thursday,Dubai,Jeddah,International,Boeing 777,Fog,237,334,390,85.64,619,206746,59,Moderate,Delayed,28268.5,71236.6,Flight operated as scheduled.,3.6
+PK-123,2026-05-22,May,Friday,Doha,Lahore,International,Airbus A320,Rain,287,132,180,73.33,637,84084,110,Severe,Delayed,11868.0,29907.4,"Disappointing delay, missed my connecting plans.",1.8
+PK-124,2026-03-03,March,Tuesday,London,Toronto,International,Boeing 737,Clear,550,114,160,71.25,1432,163248,34,Moderate,Delayed,21565.5,54345.1,Late departure and uncomfortable waiting experience.,3.3
+PK-125,2025-12-18,December,Thursday,Toronto,Islamabad,International,Boeing 737,Clear,452,128,160,80.0,1412,180736,80,Severe,Delayed,19631.8,49472.1,Flight was delayed and boarding was slow and frustrating.,2.2
+PK-126,2025-08-08,August,Friday,Quetta,Riyadh,International,Airbus A320,Cloudy,277,131,180,72.78,367,48077,34,Moderate,Delayed,11221.7,28278.7,Slow baggage handling and delayed arrival.,2.6
+PK-127,2026-03-26,March,Thursday,Karachi,Jeddah,International,Boeing 777,Fog,275,373,390,95.64,377,140621,61,Moderate,Delayed,33412.9,84200.5,"Terrible delay due to weather, poor communication at gate.",2.6
+PK-128,2025-10-25,October,Saturday,Lahore,Quetta,Domestic,Boeing 737,Clear,119,134,160,83.75,125,16750,29,Minor,Delayed,5172.0,13033.4,Standard flight experience.,3.8
+PK-129,2025-08-31,August,Sunday,Lahore,Peshawar,Domestic,Boeing 737,Clear,129,117,160,73.12,229,26793,0,No Delay,On-Time,5415.3,13646.6,"Wonderful journey, satisfied with the overall comfort.",4.2
+PK-130,2025-09-03,September,Wednesday,Karachi,Lahore,Domestic,ATR 72,Cloudy,96,55,70,78.57,93,5115,0,No Delay,On-Time,1310.3,3302.0,Flight operated as scheduled.,4.7
+PK-131,2025-05-05,May,Monday,Toronto,Multan,International,Airbus A320,Clear,623,108,180,60.0,927,100116,33,Moderate,Delayed,29206.1,73599.4,Flight operated as scheduled.,2.9
+PK-132,2025-02-20,February,Thursday,Doha,Jeddah,International,Airbus A320,Clear,269,147,180,81.67,371,54537,0,No Delay,On-Time,12544.9,31613.1,"Smooth flight and friendly crew, arrived on time.",4.8
+PK-133,2025-10-30,October,Thursday,Dubai,Doha,International,Boeing 737,Storm,259,115,160,71.88,656,75440,131,Severe,Delayed,11425.6,28792.5,Late departure and uncomfortable waiting experience.,1.3
+PK-134,2026-04-30,April,Thursday,Islamabad,Doha,International,Airbus A320,Storm,209,146,180,81.11,560,81760,217,Severe,Delayed,9097.4,22925.4,"Terrible delay due to weather, poor communication at gate.",1.4
+PK-135,2025-02-04,February,Tuesday,Karachi,Doha,International,Boeing 737,Clear,159,120,160,75.0,381,45720,0,No Delay,On-Time,6263.0,15782.8,"Wonderful journey, satisfied with the overall comfort.",3.9
+PK-136,2026-04-14,April,Tuesday,London,Doha,International,Airbus A320,Clear,772,153,180,85.0,891,136323,0,No Delay,On-Time,31259.6,78774.2,"Excellent flight, very helpful staff and efficient check-in.",3.8
+PK-137,2026-03-28,March,Saturday,London,Lahore,International,Boeing 737,Clear,612,118,160,73.75,673,79414,0,No Delay,On-Time,27107.2,68310.1,Quick boarding and pleasant service throughout.,4.2
+PK-138,2025-06-01,June,Sunday,Doha,Islamabad,International,Boeing 737,Clear,270,129,160,80.62,574,74046,0,No Delay,On-Time,12120.9,30544.7,"Excellent flight, very helpful staff and efficient check-in.",4.7
+PK-139,2025-12-11,December,Thursday,Multan,Islamabad,Domestic,ATR 72,Fog,66,55,70,78.57,150,8250,36,Moderate,Delayed,877.9,2212.3,"Terrible delay due to weather, poor communication at gate.",3.0
+PK-140,2025-04-01,April,Tuesday,Multan,Islamabad,Domestic,Airbus A320,Fog,72,142,180,78.89,202,28684,36,Moderate,Delayed,3347.1,8434.7,Flight operated as scheduled.,3.4
+PK-141,2026-02-18,February,Wednesday,Riyadh,Peshawar,International,Boeing 777,Cloudy,185,380,390,97.44,516,196080,31,Moderate,Delayed,20803.7,52425.3,"Disappointing delay, missed my connecting plans.",3.3
+PK-142,2026-01-18,January,Sunday,Lahore,Doha,International,Airbus A320,Clear,222,153,180,85.0,450,68850,0,No Delay,On-Time,9033.2,22763.7,"Excellent flight, very helpful staff and efficient check-in.",4.0
+PK-143,2025-07-13,July,Sunday,Karachi,Jeddah,International,Boeing 777,Clear,251,315,390,80.77,398,125370,0,No Delay,On-Time,29298.3,73831.7,Standard flight experience.,4.0
+PK-144,2025-02-07,February,Friday,Jeddah,Doha,International,Airbus A320,Storm,261,139,180,77.22,493,68527,58,Moderate,Delayed,10595.7,26701.2,"Disappointing delay, missed my connecting plans.",3.4
+PK-145,2026-06-15,June,Monday,Lahore,Islamabad,Domestic,Airbus A320,Clear,121,125,180,69.44,121,15125,0,No Delay,On-Time,5404.6,13619.6,"Wonderful journey, satisfied with the overall comfort.",4.6
+PK-146,2025-09-01,September,Monday,Toronto,Riyadh,International,Airbus A320,Clear,457,160,180,88.89,1126,180160,85,Severe,Delayed,19315.5,48675.1,Late departure and uncomfortable waiting experience.,2.1
+PK-147,2026-05-03,May,Sunday,Quetta,Dubai,International,Boeing 737,Storm,251,119,160,74.38,383,45577,82,Severe,Delayed,10566.6,26627.8,"Disappointing delay, missed my connecting plans.",1.8
+PK-148,2026-01-06,January,Tuesday,Multan,Quetta,Domestic,ATR 72,Clear,112,56,70,80.0,259,14504,20,Minor,Delayed,1480.0,3729.6,"Average service, nothing special.",4.2
+PK-149,2026-03-01,March,Sunday,Islamabad,Toronto,International,Airbus A320,Rain,750,140,180,77.78,924,129360,72,Moderate,Delayed,32361.4,81550.7,"Disappointing delay, missed my connecting plans.",3.2
+PK-150,2026-02-19,February,Thursday,Dubai,Riyadh,International,Boeing 737,Fog,212,111,160,69.38,308,34188,51,Moderate,Delayed,9328.7,23508.3,"Disappointing delay, missed my connecting plans.",2.0
+PK-151,2025-04-17,April,Thursday,Jeddah,Islamabad,International,Boeing 737,Fog,287,127,160,79.38,630,80010,40,Moderate,Delayed,11705.2,29497.1,Standard flight experience.,2.7
+PK-152,2025-07-18,July,Friday,Karachi,Doha,International,Boeing 777,Clear,220,305,390,78.21,475,144875,0,No Delay,On-Time,24871.3,62675.7,Quick boarding and pleasant service throughout.,4.6
+PK-153,2025-09-12,September,Friday,Lahore,Karachi,Domestic,Boeing 737,Clear,80,123,160,76.88,228,28044,0,No Delay,On-Time,3564.8,8983.3,"Great experience, clean cabin and comfortable seats.",4.0
+PK-154,2025-09-29,September,Monday,Toronto,Islamabad,International,Boeing 737,Clear,459,129,160,80.62,1024,132096,133,Severe,Delayed,19220.9,48436.7,"Disappointing delay, missed my connecting plans.",1.2
+PK-155,2025-01-24,January,Friday,Multan,Islamabad,Domestic,Airbus A320,Fog,73,144,180,80.0,149,21456,51,Moderate,Delayed,3461.0,8721.7,"Average service, nothing special.",2.1
+PK-156,2025-10-26,October,Sunday,Quetta,Lahore,Domestic,Airbus A320,Clear,71,106,180,58.89,195,20670,14,Minor,Delayed,3182.4,8019.6,"Smooth flight and friendly crew, arrived on time.",3.2
+PK-157,2025-03-26,March,Wednesday,Peshawar,Lahore,Domestic,Airbus A320,Clear,118,109,180,60.56,189,20601,70,Moderate,Delayed,5113.0,12884.8,Standard flight experience.,2.3
+PK-158,2026-02-10,February,Tuesday,Doha,Toronto,International,Airbus A320,Clear,519,141,180,78.33,1366,192606,0,No Delay,On-Time,24101.9,60736.8,Standard flight experience.,4.3
+PK-159,2026-01-08,January,Thursday,Quetta,Islamabad,Domestic,Boeing 737,Fog,73,107,160,66.88,115,12305,64,Moderate,Delayed,3081.1,7764.4,"Average service, nothing special.",2.3
+PK-160,2026-05-19,May,Tuesday,Karachi,Toronto,International,Boeing 777,Cloudy,441,384,390,98.46,1271,488064,38,Moderate,Delayed,50956.4,128410.1,Late departure and uncomfortable waiting experience.,2.2
+PK-161,2026-02-11,February,Wednesday,Lahore,Peshawar,Domestic,Airbus A320,Clear,126,152,180,84.44,248,37696,0,No Delay,On-Time,5284.7,13317.4,Flight operated as scheduled.,3.8
+PK-162,2025-07-20,July,Sunday,Quetta,Lahore,Domestic,Boeing 737,Cloudy,55,145,160,90.62,151,21895,14,Minor,Delayed,2273.2,5728.5,Flight was delayed and boarding was slow and frustrating.,4.1
+PK-163,2026-06-13,June,Saturday,Toronto,Jeddah,International,Boeing 737,Storm,692,104,160,65.0,1321,137384,129,Severe,Delayed,26971.9,67969.2,Flight was delayed and boarding was slow and frustrating.,2.0
+PK-164,2025-08-13,August,Wednesday,Karachi,Riyadh,International,Boeing 777,Storm,265,261,390,66.92,357,93177,155,Severe,Delayed,31152.8,78505.1,Slow baggage handling and delayed arrival.,1.7
+PK-165,2025-06-27,June,Friday,Karachi,Riyadh,International,Airbus A320,Clear,168,152,180,84.44,622,94544,25,Minor,Delayed,7178.1,18088.8,"Average service, nothing special.",3.9
+PK-166,2026-05-10,May,Sunday,Doha,Dubai,International,Boeing 737,Clear,235,128,160,80.0,697,89216,10,Minor,Delayed,10151.2,25581.0,"Terrible delay due to weather, poor communication at gate.",4.2
+PK-167,2025-07-22,July,Tuesday,Multan,Riyadh,International,Boeing 777,Cloudy,254,341,390,87.44,468,159588,0,No Delay,On-Time,31301.6,78880.0,"Wonderful journey, satisfied with the overall comfort.",4.7
+PK-168,2025-02-11,February,Tuesday,Quetta,Multan,Domestic,Airbus A320,Cloudy,66,142,180,78.89,226,32092,17,Minor,Delayed,2866.5,7223.6,"Average service, nothing special.",3.6
+PK-169,2025-09-14,September,Sunday,Quetta,Islamabad,Domestic,ATR 72,Cloudy,64,60,70,85.71,151,9060,0,No Delay,On-Time,827.2,2084.5,Standard flight experience.,4.0
+PK-170,2026-03-11,March,Wednesday,Lahore,Riyadh,International,Boeing 777,Cloudy,255,306,390,78.46,373,114138,0,No Delay,On-Time,28270.0,71240.4,Quick boarding and pleasant service throughout.,4.6
+PK-171,2025-04-14,April,Monday,Peshawar,Toronto,International,Airbus A320,Rain,749,133,180,73.89,1418,188594,55,Moderate,Delayed,33536.3,84511.5,Slow baggage handling and delayed arrival.,2.5
+PK-172,2025-09-10,September,Wednesday,Jeddah,Toronto,International,Boeing 737,Clear,589,115,160,71.88,1198,137770,46,Moderate,Delayed,26222.7,66081.2,"Terrible delay due to weather, poor communication at gate.",3.4
+PK-173,2025-03-12,March,Wednesday,Toronto,Peshawar,International,Boeing 737,Cloudy,549,111,160,69.38,1213,134643,36,Moderate,Delayed,22114.3,55728.0,"Disappointing delay, missed my connecting plans.",3.3
+PK-174,2026-01-10,January,Saturday,Toronto,London,International,Boeing 777,Rain,778,390,390,100.0,1261,491790,70,Moderate,Delayed,88846.6,223893.4,Standard flight experience.,2.4
+PK-175,2025-09-17,September,Wednesday,Peshawar,Dubai,International,Boeing 737,Rain,232,144,160,90.0,391,56304,37,Moderate,Delayed,9225.9,23249.3,"Terrible delay due to weather, poor communication at gate.",3.3
+PK-176,2025-06-30,June,Monday,Lahore,London,International,Airbus A320,Clear,677,135,180,75.0,1269,171315,0,No Delay,On-Time,32164.4,81054.3,Flight operated as scheduled.,4.3
+PK-177,2025-05-04,May,Sunday,Lahore,Multan,Domestic,Boeing 737,Clear,101,122,160,76.25,145,17690,0,No Delay,On-Time,4439.3,11187.0,Flight operated as scheduled.,4.9
+PK-178,2025-11-05,November,Wednesday,Islamabad,Jeddah,International,Airbus A320,Clear,249,134,180,74.44,642,86028,35,Moderate,Delayed,11047.5,27839.7,"Average service, nothing special.",3.6
+PK-179,2026-01-01,January,Thursday,Doha,Karachi,International,Boeing 737,Rain,289,141,160,88.12,308,43428,36,Moderate,Delayed,11785.2,29698.7,Flight was delayed and boarding was slow and frustrating.,2.1
+PK-180,2026-05-29,May,Friday,Quetta,Jeddah,International,Boeing 737,Fog,195,110,160,68.75,622,68420,67,Moderate,Delayed,8080.8,20363.6,Standard flight experience.,2.8
+PK-181,2025-08-27,August,Wednesday,Riyadh,Islamabad,International,Airbus A320,Clear,275,133,180,73.89,522,69426,0,No Delay,On-Time,12165.5,30657.1,Flight operated as scheduled.,3.9
+PK-182,2025-03-29,March,Saturday,Islamabad,Karachi,Domestic,Airbus A320,Clear,118,135,180,75.0,237,31995,0,No Delay,On-Time,5460.4,13760.2,"Smooth flight and friendly crew, arrived on time.",4.8
+PK-183,2026-03-31,March,Tuesday,Lahore,Peshawar,Domestic,Airbus A320,Clear,116,137,180,76.11,176,24112,0,No Delay,On-Time,5298.2,13351.5,"Average service, nothing special.",4.7
+PK-184,2025-12-10,December,Wednesday,Islamabad,Dubai,International,Boeing 777,Clear,250,218,390,55.9,473,103114,16,Minor,Delayed,27408.5,69069.4,Flight operated as scheduled.,3.2
+PK-185,2026-01-18,January,Sunday,Lahore,Islamabad,Domestic,Boeing 737,Storm,68,129,160,80.62,101,13029,71,Moderate,Delayed,2926.2,7374.0,"Disappointing delay, missed my connecting plans.",3.4
+PK-186,2025-02-23,February,Sunday,Toronto,London,International,Boeing 777,Clear,594,288,390,73.85,803,231264,31,Moderate,Delayed,66004.8,166332.1,Standard flight experience.,3.3
+PK-187,2025-06-20,June,Friday,Dubai,Quetta,International,Airbus A320,Cloudy,249,102,180,56.67,504,51408,0,No Delay,On-Time,10535.6,26549.7,"Smooth flight and friendly crew, arrived on time.",4.7
+PK-188,2026-02-24,February,Tuesday,Lahore,London,International,Boeing 737,Clear,493,132,160,82.5,958,126456,83,Severe,Delayed,20092.3,50632.6,Slow baggage handling and delayed arrival.,1.0
+PK-189,2026-03-31,March,Tuesday,Karachi,Lahore,Domestic,Boeing 737,Clear,70,122,160,76.25,236,28792,83,Severe,Delayed,2925.9,7373.3,"Disappointing delay, missed my connecting plans.",1.1
+PK-190,2025-08-26,August,Tuesday,Quetta,Islamabad,Domestic,Airbus A320,Cloudy,89,169,180,93.89,127,21463,0,No Delay,On-Time,3664.8,9235.3,"Smooth flight and friendly crew, arrived on time.",4.0
+PK-191,2026-03-16,March,Monday,Multan,Karachi,Domestic,Boeing 737,Clear,65,109,160,68.12,124,13516,0,No Delay,On-Time,2667.7,6722.6,Quick boarding and pleasant service throughout.,4.5
+PK-192,2026-04-05,April,Sunday,Multan,Islamabad,Domestic,Boeing 737,Clear,57,100,160,62.5,266,26600,10,Minor,Delayed,2246.7,5661.7,"Great experience, clean cabin and comfortable seats.",4.1
+PK-193,2025-07-31,July,Thursday,London,Lahore,International,Boeing 737,Clear,718,134,160,83.75,764,102376,30,Moderate,Delayed,29306.5,73852.4,Flight operated as scheduled.,3.3
+PK-194,2026-05-06,May,Wednesday,Toronto,Lahore,International,Boeing 777,Cloudy,550,206,390,52.82,1048,215888,0,No Delay,On-Time,62043.0,156348.4,"Average service, nothing special.",4.0
+PK-195,2025-06-07,June,Saturday,Doha,Jeddah,International,Airbus A320,Fog,194,120,180,66.67,711,85320,39,Moderate,Delayed,8343.0,21024.4,Flight was delayed and boarding was slow and frustrating.,3.0
+PK-196,2025-05-11,May,Sunday,Quetta,Toronto,International,Boeing 777,Clear,688,345,390,88.46,963,332235,54,Moderate,Delayed,79980.0,201549.6,Late departure and uncomfortable waiting experience.,2.5
+PK-197,2026-01-08,January,Thursday,Dubai,Toronto,International,Boeing 737,Clear,557,142,160,88.75,1075,152650,0,No Delay,On-Time,22978.9,57906.8,"Smooth flight and friendly crew, arrived on time.",4.5
+PK-198,2025-12-14,December,Sunday,Riyadh,Jeddah,International,Airbus A320,Storm,223,153,180,85.0,640,97920,97,Severe,Delayed,10077.2,25394.5,Slow baggage handling and delayed arrival.,2.5
+PK-199,2025-03-18,March,Tuesday,Quetta,Toronto,International,Airbus A320,Rain,636,147,180,81.67,1143,168021,73,Moderate,Delayed,25864.1,65177.5,Flight was delayed and boarding was slow and frustrating.,2.8
+PK-200,2026-03-31,March,Tuesday,Islamabad,Dubai,International,Airbus A320,Clear,229,139,180,77.22,621,86319,16,Minor,Delayed,9871.4,24875.9,"Average service, nothing special.",4.1
+PK-201,2025-04-20,April,Sunday,Lahore,Islamabad,Domestic,Airbus A320,Storm,92,127,180,70.56,135,17145,64,Moderate,Delayed,3845.7,9691.2,Flight operated as scheduled.,2.6
+PK-202,2026-03-16,March,Monday,Lahore,Islamabad,Domestic,Boeing 737,Cloudy,92,81,160,50.62,181,14661,0,No Delay,On-Time,3930.3,9904.4,Flight operated as scheduled.,4.3
+PK-203,2025-01-05,January,Sunday,Quetta,Lahore,Domestic,Boeing 737,Clear,63,134,160,83.75,132,17688,0,No Delay,On-Time,2804.5,7067.3,"Average service, nothing special.",4.4
+PK-204,2026-03-12,March,Thursday,Dubai,Multan,International,Boeing 777,Cloudy,231,303,390,77.69,335,101505,0,No Delay,On-Time,27069.6,68215.4,"Wonderful journey, satisfied with the overall comfort.",4.4
+PK-205,2026-03-06,March,Friday,Multan,Toronto,International,Airbus A320,Clear,512,119,180,66.11,1109,131971,0,No Delay,On-Time,24140.4,60833.8,"Great experience, clean cabin and comfortable seats.",4.8
+PK-206,2026-03-03,March,Tuesday,Quetta,Toronto,International,Airbus A320,Fog,638,136,180,75.56,1171,159256,34,Moderate,Delayed,27753.2,69938.1,"Terrible delay due to weather, poor communication at gate.",3.6
+PK-207,2025-12-30,December,Tuesday,Dubai,Multan,International,Airbus A320,Clear,284,138,180,76.67,353,48714,97,Severe,Delayed,11586.5,29198.0,"Disappointing delay, missed my connecting plans.",1.2
+PK-208,2025-09-15,September,Monday,Peshawar,Karachi,Domestic,Boeing 737,Cloudy,125,115,160,71.88,119,13685,0,No Delay,On-Time,5306.7,13372.9,"Average service, nothing special.",3.9
+PK-209,2026-01-21,January,Wednesday,Multan,Lahore,Domestic,Airbus A320,Clear,127,118,180,65.56,240,28320,12,Minor,Delayed,5225.3,13167.8,"Great experience, clean cabin and comfortable seats.",4.2
+PK-210,2025-06-01,June,Sunday,Lahore,Toronto,International,Boeing 777,Clear,563,319,390,81.79,1404,447876,49,Moderate,Delayed,65218.2,164349.9,"Terrible delay due to weather, poor communication at gate.",3.1
+PK-211,2026-03-03,March,Tuesday,Toronto,Jeddah,International,Boeing 737,Clear,604,126,160,78.75,1340,168840,0,No Delay,On-Time,23702.9,59731.3,"Excellent flight, very helpful staff and efficient check-in.",4.7
+PK-212,2025-10-31,October,Friday,Jeddah,Quetta,International,Boeing 777,Clear,266,324,390,83.08,541,175284,20,Minor,Delayed,29150.2,73458.5,"Excellent flight, very helpful staff and efficient check-in.",4.3
+PK-213,2025-09-08,September,Monday,Dubai,London,International,Airbus A320,Clear,772,130,180,72.22,1100,143000,26,Minor,Delayed,32311.0,81423.7,"Smooth flight and friendly crew, arrived on time.",3.8
+PK-214,2025-10-04,October,Saturday,Doha,Dubai,International,Airbus A320,Cloudy,221,109,180,60.56,628,68452,0,No Delay,On-Time,10422.3,26264.2,"Smooth flight and friendly crew, arrived on time.",4.1
+PK-215,2025-11-07,November,Friday,Lahore,Multan,Domestic,Boeing 737,Rain,87,121,160,75.62,251,30371,66,Moderate,Delayed,3468.6,8740.9,"Disappointing delay, missed my connecting plans.",3.1
+PK-216,2025-01-21,January,Tuesday,Lahore,Multan,Domestic,ATR 72,Clear,112,52,70,74.29,227,11804,0,No Delay,On-Time,1489.7,3754.0,"Wonderful journey, satisfied with the overall comfort.",4.4
+PK-217,2025-03-18,March,Tuesday,Multan,Karachi,Domestic,Airbus A320,Cloudy,93,162,180,90.0,142,23004,0,No Delay,On-Time,4040.8,10182.8,Flight operated as scheduled.,4.5
+PK-218,2025-05-15,May,Thursday,Islamabad,Peshawar,Domestic,Airbus A320,Storm,100,170,180,94.44,99,16830,57,Moderate,Delayed,4679.3,11791.8,"Average service, nothing special.",3.0
+PK-219,2025-03-04,March,Tuesday,Riyadh,Jeddah,International,Boeing 737,Fog,259,126,160,78.75,469,59094,55,Moderate,Delayed,10612.9,26744.5,Standard flight experience.,3.5
+PK-220,2025-08-29,August,Friday,Jeddah,Quetta,International,Boeing 737,Cloudy,238,102,160,63.75,633,64566,0,No Delay,On-Time,9931.6,25027.6,"Wonderful journey, satisfied with the overall comfort.",4.0
+PK-221,2025-12-31,December,Wednesday,Jeddah,Quetta,International,Boeing 777,Fog,177,297,390,76.15,312,92664,45,Moderate,Delayed,19087.2,48099.7,Standard flight experience.,2.3
+PK-222,2025-12-24,December,Wednesday,Quetta,Peshawar,Domestic,Airbus A320,Rain,69,155,180,86.11,257,39835,40,Moderate,Delayed,2878.2,7253.1,"Average service, nothing special.",2.4
+PK-223,2025-09-15,September,Monday,Lahore,Peshawar,Domestic,ATR 72,Rain,78,51,70,72.86,224,11424,88,Severe,Delayed,1088.7,2743.5,Late departure and uncomfortable waiting experience.,2.3
+PK-224,2026-04-12,April,Sunday,Islamabad,Multan,Domestic,Boeing 737,Clear,75,130,160,81.25,135,17550,0,No Delay,On-Time,3133.6,7896.7,Standard flight experience.,4.7
+PK-225,2025-11-05,November,Wednesday,Islamabad,Lahore,Domestic,Airbus A320,Clear,78,158,180,87.78,159,25122,0,No Delay,On-Time,3360.2,8467.7,"Great experience, clean cabin and comfortable seats.",4.7
+PK-226,2025-02-13,February,Thursday,Karachi,Toronto,International,Boeing 737,Fog,653,102,160,63.75,1164,118728,110,Severe,Delayed,27924.1,70368.7,Late departure and uncomfortable waiting experience.,1.7
+PK-227,2026-02-22,February,Sunday,Riyadh,Jeddah,International,Airbus A320,Cloudy,161,151,180,83.89,527,79577,97,Severe,Delayed,7161.3,18046.5,Late departure and uncomfortable waiting experience.,1.2
+PK-228,2025-11-10,November,Monday,Jeddah,Islamabad,International,Boeing 777,Storm,159,369,390,94.62,650,239850,85,Severe,Delayed,19425.7,48952.8,"Disappointing delay, missed my connecting plans.",2.0
+PK-229,2025-12-13,December,Saturday,Peshawar,Doha,International,Airbus A320,Clear,281,148,180,82.22,717,106116,0,No Delay,On-Time,11761.0,29637.7,"Wonderful journey, satisfied with the overall comfort.",4.9
+PK-230,2025-11-05,November,Wednesday,Riyadh,Quetta,International,Boeing 777,Clear,150,337,390,86.41,573,193101,0,No Delay,On-Time,18111.1,45640.0,Flight operated as scheduled.,4.0
+PK-231,2025-10-30,October,Thursday,London,Peshawar,International,Boeing 777,Clear,670,254,390,65.13,986,250444,0,No Delay,On-Time,74148.0,186853.0,"Great experience, clean cabin and comfortable seats.",4.3
+PK-232,2025-02-19,February,Wednesday,Jeddah,Islamabad,International,Boeing 777,Clear,235,241,390,61.79,615,148215,0,No Delay,On-Time,25784.3,64976.4,"Wonderful journey, satisfied with the overall comfort.",5.0
+PK-233,2025-11-02,November,Sunday,Dubai,London,International,Airbus A320,Rain,453,126,180,70.0,1368,172368,45,Moderate,Delayed,19597.9,49386.7,Slow baggage handling and delayed arrival.,2.3
+PK-234,2026-03-11,March,Wednesday,Islamabad,Peshawar,Domestic,Airbus A320,Fog,87,136,180,75.56,181,24616,44,Moderate,Delayed,3944.6,9940.4,Standard flight experience.,3.5
+PK-235,2025-06-15,June,Sunday,Quetta,Karachi,Domestic,Boeing 737,Clear,73,147,160,91.88,106,15582,0,No Delay,On-Time,2919.1,7356.1,"Average service, nothing special.",4.4
+PK-236,2025-11-26,November,Wednesday,Islamabad,Quetta,Domestic,Boeing 737,Rain,70,129,160,80.62,262,33798,27,Minor,Delayed,2833.8,7141.2,"Smooth flight and friendly crew, arrived on time.",3.6
+PK-237,2025-01-17,January,Friday,Toronto,London,International,Boeing 777,Clear,516,328,390,84.1,1155,378840,21,Minor,Delayed,60662.1,152868.5,"Excellent flight, very helpful staff and efficient check-in.",4.3
+PK-238,2025-07-09,July,Wednesday,Doha,London,International,Boeing 777,Clear,464,350,390,89.74,832,291200,66,Moderate,Delayed,51702.0,130289.0,Slow baggage handling and delayed arrival.,3.2
+PK-239,2025-08-27,August,Wednesday,Lahore,Islamabad,Domestic,Boeing 737,Fog,125,121,160,75.62,275,33275,79,Severe,Delayed,5455.6,13748.1,Late departure and uncomfortable waiting experience.,1.5
+PK-240,2026-06-21,June,Sunday,Multan,Lahore,Domestic,ATR 72,Cloudy,78,63,70,90.0,185,11655,40,Moderate,Delayed,1073.7,2705.7,"Average service, nothing special.",3.2
+PK-241,2025-04-28,April,Monday,Islamabad,Quetta,Domestic,Airbus A320,Rain,105,105,180,58.33,241,25305,69,Moderate,Delayed,4784.0,12055.7,"Terrible delay due to weather, poor communication at gate.",2.6
+PK-242,2025-05-31,May,Saturday,Quetta,Jeddah,International,Boeing 737,Clear,159,128,160,80.0,713,91264,0,No Delay,On-Time,7079.3,17839.8,"Wonderful journey, satisfied with the overall comfort.",4.3
+PK-243,2025-08-12,August,Tuesday,Riyadh,Dubai,International,Boeing 777,Rain,287,234,390,60.0,618,144612,55,Moderate,Delayed,33566.7,84588.1,Late departure and uncomfortable waiting experience.,2.0
+PK-244,2026-06-26,June,Friday,Multan,Islamabad,Domestic,Boeing 737,Cloudy,79,113,160,70.62,197,22261,15,Minor,Delayed,3237.5,8158.5,Flight was delayed and boarding was slow and frustrating.,4.3
+PK-245,2026-04-11,April,Saturday,Quetta,London,International,Boeing 777,Fog,457,281,390,72.05,1081,303761,129,Severe,Delayed,50166.3,126419.1,"Terrible delay due to weather, poor communication at gate.",1.4
+PK-246,2025-01-19,January,Sunday,Riyadh,Islamabad,International,Airbus A320,Rain,197,143,180,79.44,700,100100,37,Moderate,Delayed,9006.4,22696.1,Flight was delayed and boarding was slow and frustrating.,3.0
+PK-247,2025-05-08,May,Thursday,Multan,Peshawar,Domestic,Boeing 737,Clear,70,136,160,85.0,249,33864,62,Moderate,Delayed,2771.1,6983.2,"Average service, nothing special.",3.5
+PK-248,2026-03-25,March,Wednesday,Riyadh,Peshawar,International,Airbus A320,Clear,190,112,180,62.22,357,39984,8,Minor,Delayed,7786.6,19622.2,"Smooth flight and friendly crew, arrived on time.",4.2
+PK-249,2025-02-01,February,Saturday,Lahore,Riyadh,International,Boeing 777,Fog,231,302,390,77.44,277,83654,77,Severe,Delayed,26659.0,67180.7,"Disappointing delay, missed my connecting plans.",1.6
+PK-250,2026-04-13,April,Monday,Islamabad,Dubai,International,Airbus A320,Clear,208,132,180,73.33,626,82632,12,Minor,Delayed,8780.6,22127.1,"Terrible delay due to weather, poor communication at gate.",4.2
+PK-251,2025-06-03,June,Tuesday,Jeddah,London,International,Boeing 777,Clear,466,270,390,69.23,815,220050,0,No Delay,On-Time,57103.8,143901.6,Quick boarding and pleasant service throughout.,4.5
+PK-252,2026-05-17,May,Sunday,Islamabad,Quetta,Domestic,Airbus A320,Cloudy,76,119,180,66.11,208,24752,89,Severe,Delayed,3148.8,7935.0,Late departure and uncomfortable waiting experience.,1.1
+PK-253,2025-06-10,June,Tuesday,Jeddah,Riyadh,International,Boeing 737,Clear,212,108,160,67.5,460,49680,0,No Delay,On-Time,9250.1,23310.3,"Smooth flight and friendly crew, arrived on time.",4.8
+PK-254,2025-08-26,August,Tuesday,Multan,Doha,International,Boeing 777,Cloudy,284,352,390,90.26,477,167904,38,Moderate,Delayed,34896.4,87938.9,Standard flight experience.,3.2
+PK-255,2025-12-28,December,Sunday,Doha,Lahore,International,Boeing 737,Storm,160,136,160,85.0,567,77112,82,Severe,Delayed,6685.9,16848.5,Late departure and uncomfortable waiting experience.,1.3
+PK-256,2025-03-10,March,Monday,Multan,Islamabad,Domestic,ATR 72,Clear,99,52,70,74.29,90,4680,0,No Delay,On-Time,1437.8,3623.3,"Great experience, clean cabin and comfortable seats.",4.0
+PK-257,2025-11-01,November,Saturday,Dubai,Lahore,International,Airbus A320,Clear,281,134,180,74.44,444,59496,14,Minor,Delayed,12190.4,30719.8,"Average service, nothing special.",4.3
+PK-258,2025-10-03,October,Friday,Toronto,Multan,International,Boeing 777,Storm,607,219,390,56.15,1329,291051,67,Moderate,Delayed,67424.8,169910.5,Standard flight experience.,3.6
+PK-259,2026-03-05,March,Thursday,Dubai,Karachi,International,Boeing 737,Fog,288,138,160,86.25,416,57408,78,Severe,Delayed,11522.9,29037.7,"Disappointing delay, missed my connecting plans.",1.5
+PK-260,2026-06-28,June,Sunday,Toronto,Quetta,International,Boeing 777,Fog,592,336,390,86.15,1438,483168,75,Severe,Delayed,65565.2,165224.3,Flight was delayed and boarding was slow and frustrating.,1.8
+PK-261,2025-12-29,December,Monday,Dubai,Doha,International,Boeing 737,Clear,239,114,160,71.25,572,65208,0,No Delay,On-Time,9439.3,23787.0,Standard flight experience.,4.8
+PK-262,2025-08-12,August,Tuesday,Toronto,Quetta,International,Airbus A320,Cloudy,475,132,180,73.33,1257,165924,0,No Delay,On-Time,20285.9,51120.5,Quick boarding and pleasant service throughout.,4.1
+PK-263,2025-08-10,August,Sunday,Doha,Jeddah,International,Airbus A320,Clear,159,161,180,89.44,684,110124,34,Moderate,Delayed,6610.3,16658.0,Slow baggage handling and delayed arrival.,2.7
+PK-264,2025-08-17,August,Sunday,Quetta,Karachi,Domestic,Boeing 737,Clear,102,121,160,75.62,259,31339,14,Minor,Delayed,4560.9,11493.5,Flight was delayed and boarding was slow and frustrating.,3.9
+PK-265,2026-03-21,March,Saturday,Islamabad,Lahore,Domestic,Airbus A320,Cloudy,109,154,180,85.56,272,41888,0,No Delay,On-Time,4778.5,12041.8,Flight operated as scheduled.,4.1
+PK-266,2025-06-25,June,Wednesday,Jeddah,Karachi,International,Boeing 737,Clear,217,89,160,55.62,587,52243,11,Minor,Delayed,9324.0,23496.5,Standard flight experience.,4.0
+PK-267,2025-04-02,April,Wednesday,Riyadh,Karachi,International,Boeing 737,Clear,164,120,160,75.0,545,65400,0,No Delay,On-Time,6583.4,16590.2,"Wonderful journey, satisfied with the overall comfort.",4.3
+PK-268,2025-07-02,July,Wednesday,Karachi,Islamabad,Domestic,Boeing 737,Clear,97,135,160,84.38,265,35775,114,Severe,Delayed,3759.7,9474.4,Late departure and uncomfortable waiting experience.,2.2
+PK-269,2025-01-13,January,Monday,Karachi,Jeddah,International,Boeing 777,Cloudy,285,327,390,83.85,367,120009,122,Severe,Delayed,34609.3,87215.4,Slow baggage handling and delayed arrival.,1.7
+PK-270,2025-02-27,February,Thursday,Doha,Dubai,International,Airbus A320,Clear,242,160,180,88.89,600,96000,30,Moderate,Delayed,11242.5,28331.1,Slow baggage handling and delayed arrival.,3.6
+PK-271,2025-02-19,February,Wednesday,Peshawar,Lahore,Domestic,Airbus A320,Clear,109,132,180,73.33,274,36168,13,Minor,Delayed,5135.6,12941.7,"Great experience, clean cabin and comfortable seats.",4.2
+PK-272,2026-02-26,February,Thursday,Doha,Quetta,International,Boeing 777,Cloudy,259,249,390,63.85,371,92379,38,Moderate,Delayed,28631.2,72150.6,Slow baggage handling and delayed arrival.,2.1
+PK-273,2026-01-30,January,Friday,Lahore,Jeddah,International,Airbus A320,Cloudy,244,141,180,78.33,402,56682,0,No Delay,On-Time,10366.9,26124.6,"Smooth flight and friendly crew, arrived on time.",4.8
+PK-274,2026-01-16,January,Friday,Jeddah,Multan,International,Boeing 777,Storm,154,291,390,74.62,465,135315,67,Moderate,Delayed,16621.6,41886.4,Late departure and uncomfortable waiting experience.,2.2
+PK-275,2025-09-10,September,Wednesday,Lahore,Peshawar,Domestic,ATR 72,Clear,106,51,70,72.86,193,9843,8,Minor,Delayed,1463.7,3688.5,Quick boarding and pleasant service throughout.,3.0
+PK-276,2026-01-27,January,Tuesday,Jeddah,Dubai,International,Boeing 737,Clear,196,128,160,80.0,559,71552,0,No Delay,On-Time,7900.5,19909.3,Quick boarding and pleasant service throughout.,4.8
+PK-277,2025-03-30,March,Sunday,Quetta,Karachi,Domestic,Airbus A320,Clear,83,144,180,80.0,129,18576,0,No Delay,On-Time,3561.3,8974.5,"Wonderful journey, satisfied with the overall comfort.",3.9
+PK-278,2026-05-07,May,Thursday,Lahore,Riyadh,International,Boeing 777,Cloudy,195,307,390,78.72,270,82890,51,Moderate,Delayed,21652.9,54565.3,Late departure and uncomfortable waiting experience.,3.6
+PK-279,2025-10-01,October,Wednesday,Toronto,Jeddah,International,Boeing 737,Clear,454,100,160,62.5,1417,141700,0,No Delay,On-Time,20555.8,51800.6,"Wonderful journey, satisfied with the overall comfort.",4.3
+PK-280,2026-05-28,May,Thursday,Lahore,London,International,Airbus A320,Storm,441,153,180,85.0,1033,158049,66,Moderate,Delayed,18258.1,46010.4,Flight operated as scheduled.,2.8
+PK-281,2025-03-25,March,Tuesday,Peshawar,Karachi,Domestic,Airbus A320,Cloudy,61,124,180,68.89,91,11284,40,Moderate,Delayed,2580.4,6502.6,Flight operated as scheduled.,2.7
+PK-282,2025-09-29,September,Monday,Lahore,Quetta,Domestic,Boeing 737,Cloudy,119,147,160,91.88,164,24108,0,No Delay,On-Time,4747.3,11963.2,"Great experience, clean cabin and comfortable seats.",4.3
+PK-283,2026-01-16,January,Friday,Karachi,Doha,International,Boeing 777,Cloudy,178,316,390,81.03,472,149152,0,No Delay,On-Time,19995.8,50389.4,"Great experience, clean cabin and comfortable seats.",4.7
+PK-284,2025-09-28,September,Sunday,Multan,Dubai,International,Boeing 737,Cloudy,164,133,160,83.12,652,86716,0,No Delay,On-Time,7328.9,18468.8,Standard flight experience.,4.4
+PK-285,2025-09-01,September,Monday,Karachi,Doha,International,Airbus A320,Clear,167,151,180,83.89,572,86372,16,Minor,Delayed,7861.7,19811.5,Flight operated as scheduled.,4.0
+PK-286,2025-04-01,April,Tuesday,Jeddah,Toronto,International,Airbus A320,Cloudy,619,134,180,74.44,780,104520,13,Minor,Delayed,25832.4,65097.6,"Smooth flight and friendly crew, arrived on time.",3.4
+PK-287,2025-07-28,July,Monday,Toronto,Islamabad,International,Airbus A320,Clear,453,141,180,78.33,1257,177237,0,No Delay,On-Time,18952.8,47761.1,"Great experience, clean cabin and comfortable seats.",4.3
+PK-288,2025-05-11,May,Sunday,Toronto,Peshawar,International,Airbus A320,Clear,551,117,180,65.0,721,84357,30,Moderate,Delayed,25239.6,63603.8,Flight was delayed and boarding was slow and frustrating.,2.9
+PK-289,2025-06-14,June,Saturday,Dubai,Toronto,International,Boeing 777,Fog,546,309,390,79.23,704,217536,74,Moderate,Delayed,62130.4,156568.6,"Average service, nothing special.",2.5
+PK-290,2026-01-09,January,Friday,Karachi,Toronto,International,Airbus A320,Rain,755,106,180,58.89,1445,153170,38,Moderate,Delayed,34050.4,85807.0,Standard flight experience.,3.0
+PK-291,2025-12-11,December,Thursday,Riyadh,Multan,International,Airbus A320,Clear,269,150,180,83.33,605,90750,0,No Delay,On-Time,11737.9,29579.5,Quick boarding and pleasant service throughout.,4.3
+PK-292,2025-11-28,November,Friday,London,Quetta,International,Boeing 777,Fog,502,337,390,86.41,866,291842,48,Moderate,Delayed,56139.5,141471.5,"Disappointing delay, missed my connecting plans.",2.8
+PK-293,2025-07-17,July,Thursday,Peshawar,Karachi,Domestic,Airbus A320,Clear,66,161,180,89.44,205,33005,31,Moderate,Delayed,2791.0,7033.3,Slow baggage handling and delayed arrival.,3.5
+PK-294,2026-06-08,June,Monday,Dubai,London,International,Airbus A320,Clear,755,146,180,81.11,1071,156366,0,No Delay,On-Time,33667.3,84841.6,"Great experience, clean cabin and comfortable seats.",3.9
+PK-295,2025-02-17,February,Monday,Toronto,Peshawar,International,Boeing 777,Cloudy,631,344,390,88.21,858,295152,30,Moderate,Delayed,67543.8,170210.4,Flight was delayed and boarding was slow and frustrating.,3.1
+PK-296,2025-07-07,July,Monday,Quetta,Lahore,Domestic,Boeing 737,Clear,74,130,160,81.25,259,33670,50,Moderate,Delayed,3151.6,7942.0,"Disappointing delay, missed my connecting plans.",2.2
+PK-297,2025-03-06,March,Thursday,Lahore,Jeddah,International,Boeing 737,Cloudy,289,135,160,84.38,404,54540,0,No Delay,On-Time,11337.4,28570.2,"Average service, nothing special.",4.9
+PK-298,2025-07-05,July,Saturday,Doha,Toronto,International,Airbus A320,Cloudy,550,134,180,74.44,934,125156,15,Minor,Delayed,22999.9,57959.7,"Wonderful journey, satisfied with the overall comfort.",3.1
+PK-299,2026-06-10,June,Wednesday,Jeddah,Dubai,International,Boeing 777,Cloudy,155,224,390,57.44,307,68768,79,Severe,Delayed,19108.0,48152.2,"Terrible delay due to weather, poor communication at gate.",1.2
+PK-300,2025-07-19,July,Saturday,London,Peshawar,International,Boeing 737,Clear,735,108,160,67.5,1079,116532,0,No Delay,On-Time,30222.4,76160.4,Standard flight experience.,4.0
+PK-301,2026-05-12,May,Tuesday,Quetta,Jeddah,International,Boeing 777,Clear,186,281,390,72.05,411,115491,0,No Delay,On-Time,22320.4,56247.4,"Excellent flight, very helpful staff and efficient check-in.",4.5
+PK-302,2025-09-28,September,Sunday,Peshawar,Toronto,International,Boeing 737,Rain,481,135,160,84.38,1377,185895,64,Moderate,Delayed,19972.8,50331.5,"Average service, nothing special.",2.1
+PK-303,2026-01-18,January,Sunday,Multan,Quetta,Domestic,ATR 72,Cloudy,97,49,70,70.0,223,10927,19,Minor,Delayed,1438.3,3624.5,Flight operated as scheduled.,4.1
+PK-304,2025-09-07,September,Sunday,Doha,London,International,Boeing 777,Cloudy,455,329,390,84.36,679,223391,28,Minor,Delayed,55341.8,139461.3,"Smooth flight and friendly crew, arrived on time.",3.5
+PK-305,2025-05-26,May,Monday,Islamabad,Jeddah,International,Airbus A320,Fog,248,138,180,76.67,578,79764,58,Moderate,Delayed,10387.9,26177.5,Flight was delayed and boarding was slow and frustrating.,3.1
+PK-306,2026-02-22,February,Sunday,Doha,Dubai,International,Airbus A320,Clear,234,109,180,60.56,397,43273,0,No Delay,On-Time,9543.4,24049.4,Flight operated as scheduled.,4.9
+PK-307,2026-06-14,June,Sunday,Jeddah,Peshawar,International,Boeing 737,Clear,255,103,160,64.38,370,38110,0,No Delay,On-Time,10747.2,27082.9,"Excellent flight, very helpful staff and efficient check-in.",4.5
+PK-308,2025-05-24,May,Saturday,Doha,London,International,Boeing 777,Clear,721,295,390,75.64,712,210040,0,No Delay,On-Time,80953.2,204002.1,Quick boarding and pleasant service throughout.,4.7
+PK-309,2026-03-02,March,Monday,Islamabad,London,International,Boeing 777,Clear,608,331,390,84.87,1324,438244,0,No Delay,On-Time,65224.5,164365.7,"Smooth flight and friendly crew, arrived on time.",5.0
+PK-310,2025-05-23,May,Friday,Peshawar,Islamabad,Domestic,ATR 72,Cloudy,64,64,70,91.43,198,12672,14,Minor,Delayed,878.3,2213.3,Flight operated as scheduled.,4.0
+PK-311,2026-01-27,January,Tuesday,Multan,Islamabad,Domestic,Airbus A320,Clear,120,149,180,82.78,195,29055,21,Minor,Delayed,4916.0,12388.3,Standard flight experience.,4.0
+PK-312,2026-03-07,March,Saturday,Karachi,Lahore,Domestic,Boeing 737,Clear,108,119,160,74.38,248,29512,13,Minor,Delayed,4214.0,10619.3,"Wonderful journey, satisfied with the overall comfort.",3.6
+PK-313,2025-09-03,September,Wednesday,Dubai,Peshawar,International,Boeing 737,Storm,261,129,160,80.62,272,35088,60,Moderate,Delayed,11542.0,29085.8,Slow baggage handling and delayed arrival.,3.4
+PK-314,2026-02-07,February,Saturday,Lahore,Jeddah,International,Boeing 777,Clear,256,390,390,100.0,381,148590,21,Minor,Delayed,29541.0,74443.3,"Average service, nothing special.",3.4
+PK-315,2025-05-29,May,Thursday,Peshawar,London,International,Airbus A320,Cloudy,564,143,180,79.44,1295,185185,37,Moderate,Delayed,25585.7,64476.0,"Average service, nothing special.",2.2
+PK-316,2025-02-13,February,Thursday,Dubai,Karachi,International,Airbus A320,Storm,191,156,180,86.67,610,95160,97,Severe,Delayed,8737.6,22018.8,"Terrible delay due to weather, poor communication at gate.",1.6
+PK-317,2025-02-22,February,Saturday,Riyadh,Dubai,International,Boeing 737,Clear,151,112,160,70.0,350,39200,31,Moderate,Delayed,5960.4,15020.2,Flight operated as scheduled.,3.3
+PK-318,2025-09-02,September,Tuesday,Jeddah,Riyadh,International,Boeing 777,Clear,204,310,390,79.49,630,195300,0,No Delay,On-Time,22699.6,57203.0,"Wonderful journey, satisfied with the overall comfort.",4.6
+PK-319,2026-05-08,May,Friday,Toronto,Riyadh,International,Boeing 737,Cloudy,771,150,160,93.75,807,121050,15,Minor,Delayed,31017.8,78164.9,Standard flight experience.,4.3
+PK-320,2025-03-11,March,Tuesday,Riyadh,Lahore,International,Airbus A320,Clear,255,133,180,73.89,612,81396,0,No Delay,On-Time,11625.2,29295.5,"Smooth flight and friendly crew, arrived on time.",4.6
+PK-321,2025-09-06,September,Saturday,Jeddah,Islamabad,International,Boeing 777,Cloudy,256,282,390,72.31,670,188940,39,Moderate,Delayed,30369.2,76530.4,Standard flight experience.,3.1
+PK-322,2026-01-20,January,Tuesday,Quetta,Multan,Domestic,Boeing 737,Clear,83,95,160,59.38,279,26505,19,Minor,Delayed,3508.0,8840.2,"Smooth flight and friendly crew, arrived on time.",3.6
+PK-323,2025-04-21,April,Monday,Karachi,London,International,Boeing 737,Rain,638,129,160,80.62,926,119454,64,Moderate,Delayed,28040.4,70661.8,Standard flight experience.,3.0
+PK-324,2026-01-30,January,Friday,Riyadh,Lahore,International,Airbus A320,Fog,268,129,180,71.67,502,64758,42,Moderate,Delayed,11019.2,27768.4,Flight was delayed and boarding was slow and frustrating.,3.3
+PK-325,2025-06-17,June,Tuesday,Jeddah,Quetta,International,Boeing 737,Cloudy,233,83,160,51.88,396,32868,39,Moderate,Delayed,10135.7,25542.0,Late departure and uncomfortable waiting experience.,2.1
+PK-326,2026-03-18,March,Wednesday,Riyadh,Lahore,International,Airbus A320,Storm,172,140,180,77.78,431,60340,68,Moderate,Delayed,7246.9,18262.2,Flight was delayed and boarding was slow and frustrating.,2.6
+PK-327,2025-11-13,November,Thursday,Riyadh,London,International,Boeing 777,Cloudy,702,262,390,67.18,1108,290296,0,No Delay,On-Time,79465.9,200254.1,"Smooth flight and friendly crew, arrived on time.",4.9
+PK-328,2025-10-26,October,Sunday,Toronto,Riyadh,International,Boeing 737,Clear,777,139,160,86.88,1091,151649,0,No Delay,On-Time,32626.7,82219.3,Standard flight experience.,4.9
+PK-329,2025-04-07,April,Monday,Jeddah,Multan,International,Airbus A320,Storm,266,124,180,68.89,648,80352,85,Severe,Delayed,11764.7,29647.0,Flight was delayed and boarding was slow and frustrating.,1.7
+PK-330,2025-09-10,September,Wednesday,London,Lahore,International,Airbus A320,Fog,678,137,180,76.11,836,114532,45,Moderate,Delayed,28527.5,71889.3,Late departure and uncomfortable waiting experience.,2.9
+PK-331,2026-04-13,April,Monday,Lahore,Riyadh,International,Boeing 777,Clear,201,318,390,81.54,394,125292,50,Moderate,Delayed,24603.6,62001.1,Flight operated as scheduled.,3.0
+PK-332,2025-01-11,January,Saturday,Doha,Jeddah,International,Boeing 777,Storm,223,266,390,68.21,267,71022,60,Moderate,Delayed,26799.9,67535.7,"Average service, nothing special.",2.8
+PK-333,2026-02-19,February,Thursday,Dubai,Karachi,International,Airbus A320,Cloudy,211,140,180,77.78,641,89740,0,No Delay,On-Time,9982.1,25154.9,"Great experience, clean cabin and comfortable seats.",4.2
+PK-334,2025-09-27,September,Saturday,Toronto,Peshawar,International,Boeing 737,Cloudy,522,86,160,53.75,1049,90214,14,Minor,Delayed,21170.6,53349.9,Quick boarding and pleasant service throughout.,3.6
+PK-335,2026-01-28,January,Wednesday,Peshawar,London,International,Boeing 777,Rain,450,319,390,81.79,1142,364298,31,Moderate,Delayed,52610.7,132579.0,Standard flight experience.,2.2
+PK-336,2025-12-29,December,Monday,Multan,Jeddah,International,Boeing 777,Cloudy,202,304,390,77.95,267,81168,39,Moderate,Delayed,24444.6,61600.4,Late departure and uncomfortable waiting experience.,3.4
+PK-337,2025-08-24,August,Sunday,Jeddah,Toronto,International,Boeing 777,Fog,481,385,390,98.72,954,367290,61,Moderate,Delayed,52612.3,132583.0,Flight was delayed and boarding was slow and frustrating.,2.5
+PK-338,2025-06-18,June,Wednesday,Islamabad,Lahore,Domestic,Airbus A320,Rain,61,143,180,79.44,166,23738,30,Moderate,Delayed,2749.5,6928.7,Standard flight experience.,2.1
+PK-339,2025-12-09,December,Tuesday,London,Quetta,International,Boeing 777,Clear,578,290,390,74.36,1104,320160,14,Minor,Delayed,66010.0,166345.2,"Terrible delay due to weather, poor communication at gate.",3.2
+PK-340,2025-03-18,March,Tuesday,Multan,Doha,International,Airbus A320,Clear,260,138,180,76.67,566,78108,63,Moderate,Delayed,12024.4,30301.5,Flight was delayed and boarding was slow and frustrating.,2.8
+PK-341,2025-11-15,November,Saturday,Peshawar,Quetta,Domestic,Boeing 737,Fog,69,125,160,78.12,196,24500,47,Moderate,Delayed,3111.1,7840.0,"Average service, nothing special.",2.9
+PK-342,2025-02-21,February,Friday,Lahore,Multan,Domestic,Airbus A320,Clear,80,180,180,100.0,155,27900,44,Moderate,Delayed,3284.8,8277.7,Slow baggage handling and delayed arrival.,2.8
+PK-343,2025-12-21,December,Sunday,Doha,Islamabad,International,Boeing 737,Fog,210,107,160,66.88,542,57994,44,Moderate,Delayed,9125.7,22996.8,"Terrible delay due to weather, poor communication at gate.",3.4
+PK-344,2025-12-10,December,Wednesday,Quetta,Riyadh,International,Boeing 777,Fog,150,390,390,100.0,565,220350,65,Moderate,Delayed,17029.6,42914.6,Flight was delayed and boarding was slow and frustrating.,3.5
+PK-345,2025-02-16,February,Sunday,Multan,Islamabad,Domestic,Airbus A320,Clear,84,168,180,93.33,192,32256,0,No Delay,On-Time,3634.8,9159.7,"Smooth flight and friendly crew, arrived on time.",4.1
+PK-346,2026-02-18,February,Wednesday,Islamabad,Dubai,International,Boeing 777,Clear,204,247,390,63.33,671,165737,26,Minor,Delayed,23337.2,58809.7,Quick boarding and pleasant service throughout.,3.7
+PK-347,2025-08-16,August,Saturday,Quetta,Peshawar,Domestic,Airbus A320,Rain,98,173,180,96.11,113,19549,33,Moderate,Delayed,4202.6,10590.6,"Disappointing delay, missed my connecting plans.",2.2
+PK-348,2026-03-06,March,Friday,Lahore,Doha,International,Airbus A320,Clear,259,124,180,68.89,600,74400,56,Moderate,Delayed,10949.5,27592.7,"Disappointing delay, missed my connecting plans.",3.4
+PK-349,2025-01-23,January,Thursday,Quetta,Islamabad,Domestic,Boeing 737,Rain,129,119,160,74.38,124,14756,86,Severe,Delayed,5325.5,13420.3,Flight was delayed and boarding was slow and frustrating.,1.9
+PK-350,2025-04-08,April,Tuesday,Karachi,Multan,Domestic,Boeing 737,Cloudy,96,122,160,76.25,224,27328,0,No Delay,On-Time,3857.8,9721.7,"Wonderful journey, satisfied with the overall comfort.",5.0
+PK-351,2025-09-27,September,Saturday,Doha,Karachi,International,Airbus A320,Fog,184,124,180,68.89,640,79360,34,Moderate,Delayed,8100.1,20412.3,"Terrible delay due to weather, poor communication at gate.",2.9
+PK-352,2025-04-13,April,Sunday,Dubai,Multan,International,Boeing 777,Clear,185,289,390,74.1,423,122247,17,Minor,Delayed,22094.7,55678.6,"Great experience, clean cabin and comfortable seats.",4.3
+PK-353,2025-06-30,June,Monday,Quetta,London,International,Airbus A320,Clear,440,131,180,72.78,808,105848,0,No Delay,On-Time,19236.2,48475.2,"Wonderful journey, satisfied with the overall comfort.",4.4
+PK-354,2025-12-27,December,Saturday,Peshawar,Jeddah,International,Boeing 737,Fog,288,146,160,91.25,302,44092,64,Moderate,Delayed,12608.5,31773.4,"Terrible delay due to weather, poor communication at gate.",2.3
+PK-355,2025-03-20,March,Thursday,Islamabad,Riyadh,International,Airbus A320,Rain,219,115,180,63.89,695,79925,91,Severe,Delayed,8989.7,22654.0,"Terrible delay due to weather, poor communication at gate.",2.4
+PK-356,2026-01-06,January,Tuesday,Dubai,Jeddah,International,Boeing 777,Cloudy,229,267,390,68.46,501,133767,0,No Delay,On-Time,24651.8,62122.5,"Smooth flight and friendly crew, arrived on time.",4.9
+PK-357,2025-02-26,February,Wednesday,Karachi,Dubai,International,Boeing 777,Storm,212,317,390,81.28,285,90345,62,Moderate,Delayed,25548.3,64381.7,"Average service, nothing special.",3.2
+PK-358,2025-04-06,April,Sunday,Doha,Peshawar,International,Boeing 777,Clear,227,311,390,79.74,496,154256,0,No Delay,On-Time,24505.1,61752.9,"Smooth flight and friendly crew, arrived on time.",4.2
+PK-359,2025-11-17,November,Monday,Doha,Peshawar,International,Boeing 777,Cloudy,180,265,390,67.95,369,97785,27,Minor,Delayed,20320.5,51207.7,"Average service, nothing special.",4.0
+PK-360,2026-03-10,March,Tuesday,Islamabad,Toronto,International,Boeing 777,Cloudy,467,286,390,73.33,1113,318318,21,Minor,Delayed,55247.3,139223.2,"Wonderful journey, satisfied with the overall comfort.",3.2
+PK-361,2025-04-04,April,Friday,Doha,Peshawar,International,Airbus A320,Clear,184,131,180,72.78,522,68382,44,Moderate,Delayed,7506.6,18916.6,Standard flight experience.,2.1
+PK-362,2025-06-13,June,Friday,Multan,Karachi,Domestic,Airbus A320,Cloudy,94,116,180,64.44,143,16588,0,No Delay,On-Time,4416.1,11128.6,Standard flight experience.,3.9
+PK-363,2026-05-21,May,Thursday,Jeddah,London,International,Boeing 777,Cloudy,764,280,390,71.79,1393,390040,21,Minor,Delayed,92253.2,232478.1,Flight operated as scheduled.,3.6
+PK-364,2026-06-25,June,Thursday,Dubai,Multan,International,Boeing 777,Cloudy,256,297,390,76.15,574,170478,0,No Delay,On-Time,28358.8,71464.2,"Wonderful journey, satisfied with the overall comfort.",4.7
+PK-365,2025-11-14,November,Friday,Karachi,Multan,Domestic,Airbus A320,Clear,87,150,180,83.33,234,35100,0,No Delay,On-Time,3664.2,9233.8,"Great experience, clean cabin and comfortable seats.",4.7
+PK-366,2025-09-02,September,Tuesday,Jeddah,Quetta,International,Boeing 737,Rain,188,150,160,93.75,458,68700,96,Severe,Delayed,8222.0,20719.4,Slow baggage handling and delayed arrival.,2.2
+PK-367,2025-07-09,July,Wednesday,Multan,Karachi,Domestic,Airbus A320,Clear,89,127,180,70.56,219,27813,0,No Delay,On-Time,3862.6,9733.8,"Wonderful journey, satisfied with the overall comfort.",4.3
+PK-368,2025-12-01,December,Monday,Doha,Dubai,International,Boeing 777,Cloudy,181,222,390,56.92,276,61272,0,No Delay,On-Time,19217.3,48427.6,Flight operated as scheduled.,4.1
+PK-369,2025-11-19,November,Wednesday,Lahore,Islamabad,Domestic,Airbus A320,Clear,75,129,180,71.67,152,19608,8,Minor,Delayed,3085.4,7775.2,Standard flight experience.,3.8
+PK-370,2025-06-10,June,Tuesday,Peshawar,Islamabad,Domestic,ATR 72,Clear,91,54,70,77.14,268,14472,20,Minor,Delayed,1202.0,3029.0,"Average service, nothing special.",4.4
+PK-371,2025-01-13,January,Monday,Doha,Riyadh,International,Boeing 777,Cloudy,162,325,390,83.33,445,144625,28,Minor,Delayed,18284.1,46075.9,Quick boarding and pleasant service throughout.,4.4
+PK-372,2025-03-24,March,Monday,Multan,Quetta,Domestic,Airbus A320,Clear,77,154,180,85.56,273,42042,9,Minor,Delayed,3424.8,8630.5,Standard flight experience.,3.9
+PK-373,2026-06-08,June,Monday,Dubai,Lahore,International,Airbus A320,Fog,213,145,180,80.56,638,92510,34,Moderate,Delayed,9685.2,24406.7,"Terrible delay due to weather, poor communication at gate.",2.3
+PK-374,2025-08-17,August,Sunday,Lahore,Jeddah,International,Airbus A320,Rain,173,124,180,68.89,531,65844,44,Moderate,Delayed,7447.8,18768.5,Slow baggage handling and delayed arrival.,2.9
+PK-375,2025-09-21,September,Sunday,Islamabad,Jeddah,International,Boeing 777,Clear,273,258,390,66.15,622,160476,0,No Delay,On-Time,30112.2,75882.7,"Excellent flight, very helpful staff and efficient check-in.",5.0
+PK-376,2025-09-13,September,Saturday,London,Islamabad,International,Boeing 777,Clear,776,317,390,81.28,784,248528,79,Severe,Delayed,86732.8,218566.7,"Disappointing delay, missed my connecting plans.",1.2
+PK-377,2026-03-04,March,Wednesday,London,Lahore,International,Airbus A320,Cloudy,704,124,180,68.89,1024,126976,0,No Delay,On-Time,29276.2,73776.0,Flight operated as scheduled.,4.1
+PK-378,2025-02-05,February,Wednesday,Jeddah,Toronto,International,Boeing 777,Clear,663,346,390,88.72,1425,493050,20,Minor,Delayed,73282.4,184671.6,Flight was delayed and boarding was slow and frustrating.,3.8
+PK-379,2025-02-15,February,Saturday,Peshawar,Toronto,International,Boeing 737,Clear,502,144,160,90.0,809,116496,16,Minor,Delayed,21103.3,53180.3,"Average service, nothing special.",4.0
+PK-380,2025-05-31,May,Saturday,Islamabad,Jeddah,International,Boeing 777,Clear,174,387,390,99.23,542,209754,0,No Delay,On-Time,20350.2,51282.5,Standard flight experience.,3.9
+PK-381,2025-09-23,September,Tuesday,Islamabad,Toronto,International,Airbus A320,Rain,626,127,180,70.56,814,103378,36,Moderate,Delayed,26704.7,67295.8,Slow baggage handling and delayed arrival.,2.8
+PK-382,2026-01-02,January,Friday,Riyadh,Doha,International,Airbus A320,Clear,269,161,180,89.44,710,114310,0,No Delay,On-Time,12014.2,30275.8,Quick boarding and pleasant service throughout.,3.9
+PK-383,2025-09-25,September,Thursday,Jeddah,Quetta,International,Boeing 737,Clear,258,125,160,78.12,505,63125,17,Minor,Delayed,10477.0,26402.0,"Great experience, clean cabin and comfortable seats.",4.0
+PK-384,2025-08-29,August,Friday,Dubai,Peshawar,International,Boeing 777,Clear,257,336,390,86.15,696,233856,0,No Delay,On-Time,28300.3,71316.8,Quick boarding and pleasant service throughout.,4.4
+PK-385,2026-05-28,May,Thursday,Jeddah,Lahore,International,Airbus A320,Clear,229,179,180,99.44,450,80550,0,No Delay,On-Time,10241.1,25807.6,"Great experience, clean cabin and comfortable seats.",4.7
+PK-386,2025-03-29,March,Saturday,Quetta,Karachi,Domestic,Airbus A320,Storm,83,126,180,70.0,133,16758,56,Moderate,Delayed,3720.8,9376.4,Slow baggage handling and delayed arrival.,2.6
+PK-387,2025-11-09,November,Sunday,Doha,Islamabad,International,Boeing 777,Rain,279,246,390,63.08,464,114144,46,Moderate,Delayed,31884.7,80349.4,"Disappointing delay, missed my connecting plans.",2.4
+PK-388,2025-10-24,October,Friday,Islamabad,London,International,Airbus A320,Rain,720,114,180,63.33,1168,133152,27,Minor,Delayed,31657.4,79776.6,Flight was delayed and boarding was slow and frustrating.,3.4
+PK-389,2025-09-16,September,Tuesday,Islamabad,Peshawar,Domestic,Airbus A320,Fog,99,180,180,100.0,116,20880,45,Moderate,Delayed,4318.4,10882.4,"Terrible delay due to weather, poor communication at gate.",3.2
+PK-390,2026-03-17,March,Tuesday,Karachi,Multan,Domestic,ATR 72,Rain,94,69,70,98.57,273,18837,38,Moderate,Delayed,1393.7,3512.1,Flight was delayed and boarding was slow and frustrating.,3.0
+PK-391,2025-05-26,May,Monday,Doha,Riyadh,International,Airbus A320,Cloudy,187,132,180,73.33,363,47916,0,No Delay,On-Time,8571.5,21600.2,"Smooth flight and friendly crew, arrived on time.",4.0
+PK-392,2026-06-05,June,Friday,Multan,Quetta,Domestic,Airbus A320,Fog,114,129,180,71.67,264,34056,68,Moderate,Delayed,5297.1,13348.7,Flight operated as scheduled.,2.1
+PK-393,2025-07-01,July,Tuesday,Karachi,Quetta,Domestic,Airbus A320,Storm,84,113,180,62.78,120,13560,84,Severe,Delayed,3967.7,9998.6,Flight was delayed and boarding was slow and frustrating.,2.1
+PK-394,2025-10-25,October,Saturday,Dubai,Peshawar,International,Boeing 777,Storm,211,310,390,79.49,345,106950,90,Severe,Delayed,23314.5,58752.5,Flight was delayed and boarding was slow and frustrating.,2.0
+PK-395,2025-10-12,October,Sunday,Multan,Lahore,Domestic,Airbus A320,Clear,66,150,180,83.33,244,36600,0,No Delay,On-Time,2826.1,7121.8,Quick boarding and pleasant service throughout.,4.3
+PK-396,2026-04-09,April,Thursday,Karachi,Peshawar,Domestic,ATR 72,Clear,75,51,70,72.86,192,9792,0,No Delay,On-Time,1124.6,2834.0,"Great experience, clean cabin and comfortable seats.",3.9
+PK-397,2025-08-28,August,Thursday,London,Doha,International,Boeing 777,Fog,454,311,390,79.74,1054,327794,40,Moderate,Delayed,54523.2,137398.5,"Average service, nothing special.",3.6
+PK-398,2025-06-05,June,Thursday,Karachi,Lahore,Domestic,Boeing 737,Rain,85,138,160,86.25,211,29118,26,Minor,Delayed,3774.7,9512.2,"Great experience, clean cabin and comfortable seats.",3.5
+PK-399,2025-01-12,January,Sunday,Doha,Riyadh,International,Airbus A320,Clear,167,130,180,72.22,482,62660,0,No Delay,On-Time,7837.1,19749.5,Quick boarding and pleasant service throughout.,5.0
+PK-400,2025-07-18,July,Friday,Lahore,Toronto,International,Airbus A320,Cloudy,458,127,180,70.56,1221,155067,0,No Delay,On-Time,18850.0,47502.0,"Wonderful journey, satisfied with the overall comfort.",4.5
+PK-401,2026-03-28,March,Saturday,Karachi,Quetta,Domestic,Airbus A320,Storm,128,120,180,66.67,123,14760,62,Moderate,Delayed,5217.6,13148.4,Standard flight experience.,2.0
+PK-402,2025-01-06,January,Monday,Karachi,Dubai,International,Boeing 777,Cloudy,256,269,390,68.97,378,101682,0,No Delay,On-Time,27356.6,68938.6,Flight operated as scheduled.,4.8
+PK-403,2026-05-05,May,Tuesday,Jeddah,Lahore,International,Airbus A320,Clear,170,124,180,68.89,393,48732,33,Moderate,Delayed,7719.3,19452.6,"Terrible delay due to weather, poor communication at gate.",2.9
+PK-404,2025-10-24,October,Friday,Dubai,Lahore,International,Airbus A320,Rain,229,148,180,82.22,688,101824,47,Moderate,Delayed,10747.8,27084.5,"Average service, nothing special.",2.0
+PK-405,2025-03-18,March,Tuesday,Multan,Islamabad,Domestic,ATR 72,Clear,59,62,70,88.57,276,17112,8,Minor,Delayed,864.4,2178.3,"Smooth flight and friendly crew, arrived on time.",4.0
+PK-406,2025-06-14,June,Saturday,Peshawar,Quetta,Domestic,ATR 72,Clear,116,57,70,81.43,143,8151,59,Moderate,Delayed,1705.0,4296.6,"Terrible delay due to weather, poor communication at gate.",3.3
+PK-407,2025-10-30,October,Thursday,Lahore,Toronto,International,Airbus A320,Cloudy,670,125,180,69.44,886,110750,14,Minor,Delayed,27650.5,69679.3,"Average service, nothing special.",3.2
+PK-408,2025-06-22,June,Sunday,Karachi,Islamabad,Domestic,Boeing 737,Clear,73,113,160,70.62,144,16272,24,Minor,Delayed,3261.4,8218.7,Flight operated as scheduled.,3.2
+PK-409,2025-03-01,March,Saturday,Peshawar,London,International,Airbus A320,Fog,629,155,180,86.11,875,135625,35,Moderate,Delayed,29763.3,75003.5,"Average service, nothing special.",2.8
+PK-410,2025-12-30,December,Tuesday,Jeddah,Karachi,International,Boeing 777,Clear,162,328,390,84.1,306,100368,0,No Delay,On-Time,17267.7,43514.6,"Great experience, clean cabin and comfortable seats.",3.9
+PK-411,2026-01-03,January,Saturday,Jeddah,Karachi,International,Airbus A320,Clear,216,142,180,78.89,289,41038,0,No Delay,On-Time,10190.6,25680.3,"Great experience, clean cabin and comfortable seats.",5.0
+PK-412,2025-03-06,March,Thursday,Peshawar,Doha,International,Boeing 777,Rain,246,279,390,71.54,586,163494,53,Moderate,Delayed,28215.2,71102.3,Flight operated as scheduled.,3.1
+PK-413,2025-06-03,June,Tuesday,Lahore,Dubai,International,Airbus A320,Clear,154,141,180,78.33,307,43287,0,No Delay,On-Time,6915.3,17426.6,"Smooth flight and friendly crew, arrived on time.",3.9
+PK-414,2025-05-14,May,Wednesday,Lahore,Multan,Domestic,Airbus A320,Cloudy,101,180,180,100.0,226,40680,31,Moderate,Delayed,4434.7,11175.4,Flight operated as scheduled.,2.8
+PK-415,2025-12-27,December,Saturday,Multan,Lahore,Domestic,Boeing 737,Clear,56,135,160,84.38,180,24300,0,No Delay,On-Time,2187.1,5511.5,Quick boarding and pleasant service throughout.,4.5
+PK-416,2026-02-03,February,Tuesday,Peshawar,Karachi,Domestic,Boeing 737,Cloudy,115,144,160,90.0,268,38592,0,No Delay,On-Time,4669.2,11766.4,"Great experience, clean cabin and comfortable seats.",3.9
+PK-417,2026-02-01,February,Sunday,Jeddah,Lahore,International,Airbus A320,Clear,161,147,180,81.67,410,60270,11,Minor,Delayed,7425.6,18712.5,"Smooth flight and friendly crew, arrived on time.",3.6
+PK-418,2026-05-28,May,Thursday,Lahore,London,International,Boeing 737,Storm,636,118,160,73.75,828,97704,72,Moderate,Delayed,24687.0,62211.2,"Terrible delay due to weather, poor communication at gate.",2.8
+PK-419,2026-02-24,February,Tuesday,Quetta,Doha,International,Airbus A320,Clear,273,130,180,72.22,675,87750,0,No Delay,On-Time,11353.9,28611.8,"Wonderful journey, satisfied with the overall comfort.",4.4
+PK-420,2025-06-25,June,Wednesday,Multan,Jeddah,International,Boeing 777,Rain,169,296,390,75.9,531,157176,31,Moderate,Delayed,17982.4,45315.6,Flight was delayed and boarding was slow and frustrating.,2.8
+PK-421,2025-02-28,February,Friday,Peshawar,Quetta,Domestic,Airbus A320,Cloudy,81,129,180,71.67,267,34443,0,No Delay,On-Time,3460.3,8720.0,"Excellent flight, very helpful staff and efficient check-in.",4.5
+PK-422,2025-12-02,December,Tuesday,London,Dubai,International,Airbus A320,Rain,674,136,180,75.56,914,124304,194,Severe,Delayed,27924.3,70369.2,Slow baggage handling and delayed arrival.,1.3
+PK-423,2026-05-16,May,Saturday,London,Quetta,International,Boeing 737,Fog,612,160,160,100.0,1139,182240,104,Severe,Delayed,27572.2,69481.9,Flight was delayed and boarding was slow and frustrating.,2.5
+PK-424,2026-06-17,June,Wednesday,Doha,Dubai,International,Airbus A320,Cloudy,228,130,180,72.22,575,74750,0,No Delay,On-Time,9934.5,25034.9,Flight operated as scheduled.,4.6
+PK-425,2025-05-06,May,Tuesday,Lahore,Peshawar,Domestic,ATR 72,Storm,128,60,70,85.71,136,8160,55,Moderate,Delayed,1680.2,4234.1,Standard flight experience.,2.1
+PK-426,2025-05-10,May,Saturday,Dubai,London,International,Boeing 737,Fog,609,112,160,70.0,1375,154000,51,Moderate,Delayed,25643.1,64620.6,Standard flight experience.,3.1
+PK-427,2025-01-21,January,Tuesday,Lahore,Toronto,International,Boeing 737,Clear,485,105,160,65.62,1080,113400,10,Minor,Delayed,20761.2,52318.2,"Smooth flight and friendly crew, arrived on time.",4.2
+PK-428,2025-03-19,March,Wednesday,Peshawar,London,International,Airbus A320,Clear,533,143,180,79.44,1177,168311,0,No Delay,On-Time,23559.6,59370.2,"Average service, nothing special.",4.9
+PK-429,2025-10-30,October,Thursday,London,Quetta,International,Boeing 737,Storm,719,113,160,70.62,793,89609,118,Severe,Delayed,30497.3,76853.2,Late departure and uncomfortable waiting experience.,1.0
+PK-430,2025-10-26,October,Sunday,Doha,Dubai,International,Airbus A320,Clear,256,115,180,63.89,346,39790,0,No Delay,On-Time,11947.0,30106.4,"Smooth flight and friendly crew, arrived on time.",4.7
+PK-431,2025-07-22,July,Tuesday,Jeddah,Islamabad,International,Boeing 777,Cloudy,195,303,390,77.69,277,83931,56,Moderate,Delayed,20756.9,52307.4,Standard flight experience.,3.5
+PK-432,2025-06-19,June,Thursday,Islamabad,London,International,Airbus A320,Cloudy,466,127,180,70.56,1283,162941,0,No Delay,On-Time,18885.7,47592.0,Standard flight experience.,4.8
+PK-433,2026-03-30,March,Monday,Riyadh,Karachi,International,Airbus A320,Storm,236,124,180,68.89,482,59768,65,Moderate,Delayed,10296.2,25946.4,Late departure and uncomfortable waiting experience.,2.9
+PK-434,2025-09-09,September,Tuesday,Jeddah,Quetta,International,Boeing 777,Storm,210,339,390,86.92,678,229842,161,Severe,Delayed,23926.5,60294.8,Slow baggage handling and delayed arrival.,2.1
+PK-435,2026-03-18,March,Wednesday,Dubai,Islamabad,International,Boeing 777,Clear,254,302,390,77.44,400,120800,37,Moderate,Delayed,30873.6,77801.5,Standard flight experience.,3.3
+PK-436,2026-06-10,June,Wednesday,Islamabad,Jeddah,International,Boeing 777,Fog,197,310,390,79.49,440,136400,49,Moderate,Delayed,22910.6,57734.7,Flight operated as scheduled.,2.9
+PK-437,2025-06-23,June,Monday,Jeddah,Riyadh,International,Boeing 777,Clear,219,384,390,98.46,541,207744,54,Moderate,Delayed,26020.2,65570.9,Standard flight experience.,3.5
+PK-438,2025-04-21,April,Monday,London,Jeddah,International,Boeing 777,Cloudy,728,308,390,78.97,787,242396,19,Minor,Delayed,83999.4,211678.5,Standard flight experience.,3.7
+PK-439,2026-06-05,June,Friday,Quetta,Toronto,International,Airbus A320,Fog,586,159,180,88.33,1395,221805,50,Moderate,Delayed,23922.3,60284.2,"Terrible delay due to weather, poor communication at gate.",2.3
+PK-440,2025-12-13,December,Saturday,Doha,Jeddah,International,Boeing 777,Cloudy,235,314,390,80.51,365,114610,59,Moderate,Delayed,26175.7,65962.8,Slow baggage handling and delayed arrival.,2.4
+PK-441,2025-06-08,June,Sunday,London,Lahore,International,Boeing 737,Storm,552,148,160,92.5,987,146076,71,Moderate,Delayed,24489.6,61713.8,"Disappointing delay, missed my connecting plans.",2.6
+PK-442,2025-12-06,December,Saturday,Lahore,Dubai,International,Airbus A320,Cloudy,155,152,180,84.44,627,95304,42,Moderate,Delayed,6953.9,17523.8,Slow baggage handling and delayed arrival.,3.4
+PK-443,2025-10-09,October,Thursday,Dubai,London,International,Boeing 777,Fog,502,350,390,89.74,906,317100,43,Moderate,Delayed,60844.7,153328.6,"Average service, nothing special.",2.2
+PK-444,2026-05-10,May,Sunday,Islamabad,Quetta,Domestic,Airbus A320,Clear,76,168,180,93.33,151,25368,7,Minor,Delayed,3213.8,8098.8,"Smooth flight and friendly crew, arrived on time.",4.1
+PK-445,2025-05-20,May,Tuesday,Riyadh,Dubai,International,Boeing 777,Rain,206,311,390,79.74,443,137773,49,Moderate,Delayed,23630.2,59548.1,Flight operated as scheduled.,3.3
+PK-446,2026-06-26,June,Friday,Karachi,Quetta,Domestic,Boeing 737,Clear,90,143,160,89.38,106,15158,28,Minor,Delayed,4003.4,10088.6,Quick boarding and pleasant service throughout.,3.4
+PK-447,2026-05-27,May,Wednesday,Multan,Islamabad,Domestic,Airbus A320,Storm,64,141,180,78.33,277,39057,74,Moderate,Delayed,2655.2,6691.1,"Terrible delay due to weather, poor communication at gate.",2.4
+PK-448,2025-04-09,April,Wednesday,Quetta,Jeddah,International,Airbus A320,Fog,222,171,180,95.0,542,92682,35,Moderate,Delayed,10072.0,25381.4,"Average service, nothing special.",3.5
+PK-449,2025-03-31,March,Monday,Peshawar,Dubai,International,Airbus A320,Fog,237,143,180,79.44,595,85085,37,Moderate,Delayed,10529.2,26533.6,"Disappointing delay, missed my connecting plans.",3.0
+PK-450,2025-10-19,October,Sunday,Lahore,Peshawar,Domestic,ATR 72,Cloudy,111,58,70,82.86,273,15834,0,No Delay,On-Time,1576.1,3971.8,"Wonderful journey, satisfied with the overall comfort.",4.1
+PK-451,2025-01-25,January,Saturday,Riyadh,Islamabad,International,Boeing 737,Clear,262,135,160,84.38,556,75060,0,No Delay,On-Time,10434.4,26294.7,Quick boarding and pleasant service throughout.,4.7
+PK-452,2025-06-13,June,Friday,Peshawar,Quetta,Domestic,Airbus A320,Fog,75,154,180,85.56,136,20944,42,Moderate,Delayed,3147.0,7930.4,"Average service, nothing special.",2.1
+PK-453,2025-08-26,August,Tuesday,Peshawar,Dubai,International,Boeing 737,Clear,172,91,160,56.88,570,51870,24,Minor,Delayed,7696.0,19393.9,Flight was delayed and boarding was slow and frustrating.,3.3
+PK-454,2026-06-14,June,Sunday,Peshawar,Multan,Domestic,ATR 72,Clear,80,56,70,80.0,114,6384,5,Minor,Delayed,1094.9,2759.1,"Terrible delay due to weather, poor communication at gate.",4.2
+PK-455,2026-06-26,June,Friday,Riyadh,Quetta,International,Boeing 737,Clear,195,160,160,100.0,397,63520,0,No Delay,On-Time,7758.9,19552.4,Quick boarding and pleasant service throughout.,4.4
+PK-456,2025-03-24,March,Monday,Lahore,Peshawar,Domestic,ATR 72,Storm,99,65,70,92.86,156,10140,63,Moderate,Delayed,1359.7,3426.4,Slow baggage handling and delayed arrival.,2.9
+PK-457,2026-05-02,May,Saturday,Lahore,Peshawar,Domestic,Airbus A320,Clear,111,131,180,72.78,143,18733,14,Minor,Delayed,4829.3,12169.8,Quick boarding and pleasant service throughout.,3.8
+PK-458,2025-02-19,February,Wednesday,Toronto,Doha,International,Airbus A320,Clear,467,146,180,81.11,772,112712,61,Moderate,Delayed,20347.6,51276.0,"Terrible delay due to weather, poor communication at gate.",3.6
+PK-459,2026-02-13,February,Friday,Riyadh,Dubai,International,Boeing 777,Rain,255,335,390,85.9,672,225120,50,Moderate,Delayed,31364.5,79038.5,"Average service, nothing special.",2.8
+PK-460,2026-04-07,April,Tuesday,Jeddah,London,International,Boeing 737,Rain,685,101,160,63.12,1305,131805,39,Moderate,Delayed,27614.2,69587.8,Slow baggage handling and delayed arrival.,3.5
+PK-461,2026-05-02,May,Saturday,Toronto,Quetta,International,Boeing 737,Storm,634,125,160,78.12,1373,171625,60,Moderate,Delayed,27585.5,69515.5,"Terrible delay due to weather, poor communication at gate.",2.3
+PK-462,2025-05-02,May,Friday,Multan,Islamabad,Domestic,Boeing 737,Clear,115,108,160,67.5,187,20196,9,Minor,Delayed,4636.9,11685.0,Standard flight experience.,3.1
+PK-463,2026-05-03,May,Sunday,Islamabad,Riyadh,International,Boeing 737,Cloudy,221,94,160,58.75,332,31208,0,No Delay,On-Time,8928.0,22498.6,"Average service, nothing special.",4.9
+PK-464,2025-03-05,March,Wednesday,Islamabad,Lahore,Domestic,Boeing 737,Clear,90,106,160,66.25,152,16112,39,Moderate,Delayed,3512.9,8852.5,"Terrible delay due to weather, poor communication at gate.",3.1
+PK-465,2025-10-11,October,Saturday,Quetta,Peshawar,Domestic,Boeing 737,Rain,102,103,160,64.38,160,16480,78,Severe,Delayed,4484.4,11300.7,Slow baggage handling and delayed arrival.,1.1
+PK-466,2025-09-14,September,Sunday,Riyadh,Jeddah,International,Boeing 777,Fog,242,270,390,69.23,299,80730,73,Moderate,Delayed,26610.8,67059.2,"Terrible delay due to weather, poor communication at gate.",2.2
+PK-467,2025-06-22,June,Sunday,Toronto,London,International,Boeing 777,Clear,558,294,390,75.38,660,194040,21,Minor,Delayed,60612.6,152743.8,Quick boarding and pleasant service throughout.,3.9
+PK-468,2025-01-13,January,Monday,Multan,Riyadh,International,Boeing 737,Clear,152,111,160,69.38,385,42735,0,No Delay,On-Time,6192.4,15604.8,Quick boarding and pleasant service throughout.,4.0
+PK-469,2026-02-26,February,Thursday,Karachi,Multan,Domestic,Airbus A320,Rain,104,158,180,87.78,207,32706,36,Moderate,Delayed,4310.6,10862.7,Flight operated as scheduled.,2.7
+PK-470,2025-07-03,July,Thursday,Peshawar,Multan,Domestic,Airbus A320,Rain,60,180,180,100.0,143,25740,41,Moderate,Delayed,2753.4,6938.6,Slow baggage handling and delayed arrival.,3.2
+PK-471,2025-12-28,December,Sunday,Karachi,Multan,Domestic,Airbus A320,Storm,95,106,180,58.89,114,12084,67,Moderate,Delayed,4163.9,10493.0,Late departure and uncomfortable waiting experience.,2.8
+PK-472,2025-08-12,August,Tuesday,Peshawar,Quetta,Domestic,Airbus A320,Clear,108,127,180,70.56,220,27940,40,Moderate,Delayed,4587.0,11559.2,Slow baggage handling and delayed arrival.,3.0
+PK-473,2025-07-24,July,Thursday,Doha,Karachi,International,Boeing 737,Rain,284,93,160,58.12,432,40176,44,Moderate,Delayed,11514.4,29016.3,Standard flight experience.,2.6
+PK-474,2026-04-29,April,Wednesday,London,Quetta,International,Boeing 777,Rain,529,343,390,87.95,825,282975,38,Moderate,Delayed,62842.5,158363.1,"Average service, nothing special.",3.1
+PK-475,2025-02-21,February,Friday,Karachi,Lahore,Domestic,Boeing 737,Cloudy,80,123,160,76.88,195,23985,27,Minor,Delayed,3424.6,8630.0,"Excellent flight, very helpful staff and efficient check-in.",3.3
+PK-476,2026-02-07,February,Saturday,Lahore,Islamabad,Domestic,ATR 72,Clear,98,54,70,77.14,279,15066,0,No Delay,On-Time,1471.4,3707.9,"Average service, nothing special.",4.7
+PK-477,2026-02-12,February,Thursday,Multan,Dubai,International,Boeing 777,Storm,278,330,390,84.62,664,219120,100,Severe,Delayed,34460.6,86840.7,Late departure and uncomfortable waiting experience.,1.4
+PK-478,2025-07-27,July,Sunday,Dubai,Lahore,International,Boeing 777,Cloudy,217,346,390,88.72,497,171962,0,No Delay,On-Time,25434.5,64094.9,"Smooth flight and friendly crew, arrived on time.",4.0
+PK-479,2025-05-24,May,Saturday,Quetta,Doha,International,Airbus A320,Rain,176,135,180,75.0,597,80595,50,Moderate,Delayed,7588.3,19122.5,"Average service, nothing special.",3.4
+PK-480,2025-01-03,January,Friday,Dubai,Doha,International,Boeing 777,Cloudy,172,357,390,91.54,495,176715,0,No Delay,On-Time,19420.4,48939.4,"Great experience, clean cabin and comfortable seats.",4.4
+PK-481,2026-05-27,May,Wednesday,Peshawar,Toronto,International,Boeing 777,Clear,625,262,390,67.18,1268,332216,30,Moderate,Delayed,70104.0,176662.1,"Disappointing delay, missed my connecting plans.",2.9
+PK-482,2026-06-02,June,Tuesday,Islamabad,Dubai,International,Boeing 777,Fog,163,296,390,75.9,323,95608,41,Moderate,Delayed,19003.3,47888.3,Slow baggage handling and delayed arrival.,2.4
+PK-483,2025-05-12,May,Monday,Multan,Quetta,Domestic,Airbus A320,Clear,80,124,180,68.89,166,20584,0,No Delay,On-Time,3343.0,8424.4,"Excellent flight, very helpful staff and efficient check-in.",4.5
+PK-484,2025-01-18,January,Saturday,Riyadh,Lahore,International,Boeing 777,Clear,195,304,390,77.95,356,108224,0,No Delay,On-Time,21690.6,54660.3,Quick boarding and pleasant service throughout.,4.9
+PK-485,2025-03-09,March,Sunday,Toronto,Jeddah,International,Airbus A320,Storm,683,148,180,82.22,687,101676,56,Moderate,Delayed,28157.5,70956.9,Slow baggage handling and delayed arrival.,2.2
+PK-486,2025-02-06,February,Thursday,Lahore,Jeddah,International,Airbus A320,Clear,280,148,180,82.22,418,61864,0,No Delay,On-Time,12186.1,30709.0,Standard flight experience.,4.0
+PK-487,2026-03-30,March,Monday,Toronto,London,International,Airbus A320,Clear,617,125,180,69.44,1112,139000,78,Severe,Delayed,25581.7,64465.9,Flight was delayed and boarding was slow and frustrating.,1.1
+PK-488,2026-05-02,May,Saturday,Doha,Quetta,International,Boeing 737,Clear,179,106,160,66.25,367,38902,55,Moderate,Delayed,7181.4,18097.1,Slow baggage handling and delayed arrival.,2.1
+PK-489,2025-03-25,March,Tuesday,Multan,London,International,Airbus A320,Clear,550,180,180,100.0,843,151740,0,No Delay,On-Time,23579.2,59419.6,"Smooth flight and friendly crew, arrived on time.",4.7
+PK-490,2026-02-12,February,Thursday,Peshawar,Quetta,Domestic,Boeing 737,Cloudy,85,101,160,63.12,135,13635,0,No Delay,On-Time,3567.3,8989.6,"Excellent flight, very helpful staff and efficient check-in.",4.5
+PK-491,2025-04-08,April,Tuesday,Lahore,Quetta,Domestic,ATR 72,Clear,74,46,70,65.71,125,5750,0,No Delay,On-Time,1044.0,2630.9,Flight operated as scheduled.,4.3
+PK-492,2025-07-20,July,Sunday,Toronto,Karachi,International,Boeing 777,Clear,744,258,390,66.15,827,213366,22,Minor,Delayed,91068.3,229492.1,"Wonderful journey, satisfied with the overall comfort.",3.9
+PK-493,2025-11-24,November,Monday,Doha,Dubai,International,Boeing 777,Clear,217,309,390,79.23,439,135651,0,No Delay,On-Time,25139.2,63350.8,"Wonderful journey, satisfied with the overall comfort.",4.3
+PK-494,2026-01-29,January,Thursday,Doha,Peshawar,International,Boeing 777,Fog,224,219,390,56.15,434,95046,57,Moderate,Delayed,26804.8,67548.1,"Average service, nothing special.",2.4
+PK-495,2026-04-23,April,Thursday,Multan,Jeddah,International,Airbus A320,Rain,183,125,180,69.44,414,51750,38,Moderate,Delayed,8269.8,20839.9,Late departure and uncomfortable waiting experience.,3.3
+PK-496,2025-01-25,January,Saturday,Peshawar,London,International,Airbus A320,Clear,545,124,180,68.89,1412,175088,9,Minor,Delayed,25771.1,64943.2,"Wonderful journey, satisfied with the overall comfort.",3.2
+PK-497,2025-04-18,April,Friday,Doha,Lahore,International,Airbus A320,Fog,260,146,180,81.11,599,87454,39,Moderate,Delayed,11243.9,28334.6,Standard flight experience.,2.3
+PK-498,2025-06-03,June,Tuesday,Lahore,Karachi,Domestic,Airbus A320,Cloudy,87,124,180,68.89,213,26412,0,No Delay,On-Time,3797.8,9570.5,Quick boarding and pleasant service throughout.,4.7
+PK-499,2025-06-19,June,Thursday,Peshawar,Lahore,Domestic,Airbus A320,Cloudy,78,126,180,70.0,257,32382,0,No Delay,On-Time,3197.7,8058.2,Flight operated as scheduled.,3.9
+PK-500,2026-06-29,June,Monday,Jeddah,Riyadh,International,Boeing 777,Clear,211,342,390,87.69,345,117990,21,Minor,Delayed,24618.6,62038.9,Standard flight experience.,3.4
+PK-501,2026-03-01,March,Sunday,London,Dubai,International,Boeing 737,Fog,663,129,160,80.62,1026,132354,91,Severe,Delayed,28790.5,72552.1,"Terrible delay due to weather, poor communication at gate.",1.8
+PK-502,2025-06-24,June,Tuesday,Peshawar,Quetta,Domestic,Boeing 737,Cloudy,121,128,160,80.0,236,30208,29,Minor,Delayed,4893.3,12331.1,"Terrible delay due to weather, poor communication at gate.",3.7
+PK-503,2026-06-15,June,Monday,Peshawar,Jeddah,International,Boeing 777,Clear,283,251,390,64.36,533,133783,22,Minor,Delayed,30735.8,77454.2,Flight was delayed and boarding was slow and frustrating.,4.1
+PK-504,2025-09-30,September,Tuesday,Dubai,London,International,Boeing 777,Clear,705,296,390,75.9,1151,340696,0,No Delay,On-Time,81195.6,204612.9,"Smooth flight and friendly crew, arrived on time.",4.8
+PK-505,2025-10-01,October,Wednesday,Dubai,Riyadh,International,Boeing 777,Cloudy,249,296,390,75.9,551,163096,23,Minor,Delayed,28098.9,70809.2,"Excellent flight, very helpful staff and efficient check-in.",3.0
+PK-506,2025-08-25,August,Monday,Lahore,Jeddah,International,Boeing 737,Clear,160,117,160,73.12,451,52767,10,Minor,Delayed,6653.4,16766.6,"Smooth flight and friendly crew, arrived on time.",4.3
+PK-507,2025-03-20,March,Thursday,Karachi,Lahore,Domestic,Airbus A320,Cloudy,60,148,180,82.22,133,19684,0,No Delay,On-Time,2792.1,7036.1,"Great experience, clean cabin and comfortable seats.",4.6
+PK-508,2026-05-26,May,Tuesday,Karachi,Peshawar,Domestic,ATR 72,Cloudy,129,65,70,92.86,166,10790,46,Moderate,Delayed,1939.5,4887.5,Standard flight experience.,2.9
+PK-509,2025-01-08,January,Wednesday,Riyadh,Peshawar,International,Boeing 777,Fog,235,348,390,89.23,689,239772,67,Moderate,Delayed,25413.8,64042.8,Standard flight experience.,3.5
+PK-510,2025-04-06,April,Sunday,Toronto,Jeddah,International,Airbus A320,Clear,751,116,180,64.44,757,87812,28,Minor,Delayed,30827.5,77685.3,"Average service, nothing special.",3.4
+PK-511,2025-05-06,May,Tuesday,London,Toronto,International,Airbus A320,Clear,616,177,180,98.33,727,128679,8,Minor,Delayed,25824.9,65078.7,Flight was delayed and boarding was slow and frustrating.,3.9
+PK-512,2025-06-02,June,Monday,Karachi,Riyadh,International,Boeing 777,Clear,182,276,390,70.77,347,95772,41,Moderate,Delayed,19933.7,50232.9,Flight was delayed and boarding was slow and frustrating.,2.2
+PK-513,2025-03-13,March,Thursday,Multan,Doha,International,Airbus A320,Clear,229,120,180,66.67,297,35640,0,No Delay,On-Time,10373.5,26141.2,Standard flight experience.,3.8
+PK-514,2025-01-10,January,Friday,Jeddah,Peshawar,International,Airbus A320,Fog,265,160,180,88.89,360,57600,59,Moderate,Delayed,11056.4,27862.1,Standard flight experience.,2.1
+PK-515,2026-01-06,January,Tuesday,Toronto,Multan,International,Boeing 777,Clear,688,297,390,76.15,1215,360855,27,Minor,Delayed,83780.5,211126.9,"Smooth flight and friendly crew, arrived on time.",4.1
+PK-516,2026-06-14,June,Sunday,Toronto,Riyadh,International,Boeing 737,Rain,596,122,160,76.25,1057,128954,41,Moderate,Delayed,26451.8,66658.5,Slow baggage handling and delayed arrival.,2.5
+PK-517,2025-03-08,March,Saturday,Riyadh,Peshawar,International,Airbus A320,Fog,170,161,180,89.44,470,75670,146,Severe,Delayed,6918.1,17433.6,Late departure and uncomfortable waiting experience.,1.4
+PK-518,2025-06-11,June,Wednesday,Dubai,Toronto,International,Boeing 777,Rain,587,260,390,66.67,876,227760,90,Severe,Delayed,67632.7,170434.4,Late departure and uncomfortable waiting experience.,2.2
+PK-519,2025-10-04,October,Saturday,Riyadh,Multan,International,Boeing 737,Fog,289,115,160,71.88,318,36570,67,Moderate,Delayed,11248.7,28346.7,"Average service, nothing special.",2.5
+PK-520,2026-05-22,May,Friday,Doha,Jeddah,International,Airbus A320,Cloudy,286,139,180,77.22,423,58797,0,No Delay,On-Time,13382.5,33723.9,Flight operated as scheduled.,4.1
+PK-521,2026-01-15,January,Thursday,London,Dubai,International,Boeing 777,Clear,778,261,390,66.92,807,210627,15,Minor,Delayed,90756.8,228707.1,"Smooth flight and friendly crew, arrived on time.",3.6
+PK-522,2026-02-23,February,Monday,Islamabad,Doha,International,Boeing 737,Cloudy,191,134,160,83.75,576,77184,0,No Delay,On-Time,8660.3,21824.0,Standard flight experience.,4.0
+PK-523,2025-11-14,November,Friday,Karachi,Multan,Domestic,Airbus A320,Cloudy,96,146,180,81.11,236,34456,0,No Delay,On-Time,4425.4,11152.0,Flight operated as scheduled.,4.8
+PK-524,2025-08-16,August,Saturday,Peshawar,Karachi,Domestic,Airbus A320,Rain,88,174,180,96.67,267,46458,37,Moderate,Delayed,3808.2,9596.7,Flight was delayed and boarding was slow and frustrating.,2.1
+PK-525,2025-04-20,April,Sunday,Doha,Riyadh,International,Boeing 737,Rain,178,113,160,70.62,408,46104,64,Moderate,Delayed,7978.8,20106.6,Flight was delayed and boarding was slow and frustrating.,2.1
+PK-526,2026-04-17,April,Friday,London,Multan,International,Boeing 777,Clear,670,313,390,80.26,706,220978,15,Minor,Delayed,77188.9,194516.0,"Smooth flight and friendly crew, arrived on time.",3.8
+PK-527,2026-03-16,March,Monday,Lahore,Karachi,Domestic,Boeing 737,Rain,72,124,160,77.5,155,19220,35,Moderate,Delayed,3033.5,7644.4,Flight operated as scheduled.,2.1
+PK-528,2025-01-14,January,Tuesday,Jeddah,Doha,International,Airbus A320,Rain,218,124,180,68.89,670,83080,28,Minor,Delayed,9306.4,23452.1,Flight operated as scheduled.,3.8
+PK-529,2026-01-26,January,Monday,Islamabad,Toronto,International,Boeing 777,Clear,664,341,390,87.44,1445,492745,0,No Delay,On-Time,77444.6,195160.4,Standard flight experience.,4.3
+PK-530,2025-02-16,February,Sunday,Karachi,Quetta,Domestic,ATR 72,Clear,85,46,70,65.71,187,8602,8,Minor,Delayed,1127.1,2840.3,Flight operated as scheduled.,3.0
+PK-531,2026-02-08,February,Sunday,London,Toronto,International,Airbus A320,Cloudy,617,90,180,50.0,889,80010,0,No Delay,On-Time,28951.8,72958.5,"Great experience, clean cabin and comfortable seats.",4.0
+PK-532,2026-03-27,March,Friday,Riyadh,Doha,International,Boeing 737,Rain,225,132,160,82.5,352,46464,49,Moderate,Delayed,9681.9,24398.4,Slow baggage handling and delayed arrival.,3.2
+PK-533,2025-03-13,March,Thursday,Islamabad,Quetta,Domestic,Boeing 737,Rain,66,121,160,75.62,219,26499,35,Moderate,Delayed,2671.4,6731.9,"Average service, nothing special.",3.5
+PK-534,2025-08-25,August,Monday,Multan,Quetta,Domestic,Boeing 737,Clear,111,130,160,81.25,121,15730,0,No Delay,On-Time,4842.9,12204.1,Standard flight experience.,4.7
+PK-535,2025-03-09,March,Sunday,Peshawar,Toronto,International,Airbus A320,Cloudy,621,152,180,84.44,881,133912,30,Moderate,Delayed,25926.4,65334.5,Flight was delayed and boarding was slow and frustrating.,2.9
+PK-536,2025-11-06,November,Thursday,Peshawar,Multan,Domestic,ATR 72,Clear,97,51,70,72.86,116,5916,7,Minor,Delayed,1316.3,3317.1,"Great experience, clean cabin and comfortable seats.",3.8
+PK-537,2026-05-22,May,Friday,Quetta,Karachi,Domestic,Boeing 737,Clear,97,109,160,68.12,162,17658,0,No Delay,On-Time,3774.7,9512.2,"Great experience, clean cabin and comfortable seats.",4.9
+PK-538,2025-02-14,February,Friday,Jeddah,Toronto,International,Airbus A320,Clear,747,130,180,72.22,1016,132080,0,No Delay,On-Time,33155.8,83552.6,"Great experience, clean cabin and comfortable seats.",5.0
+PK-539,2025-08-06,August,Wednesday,London,Dubai,International,Boeing 777,Clear,662,308,390,78.97,913,281204,0,No Delay,On-Time,77154.0,194428.1,"Wonderful journey, satisfied with the overall comfort.",4.8
+PK-540,2026-06-16,June,Tuesday,Jeddah,Quetta,International,Boeing 737,Storm,200,131,160,81.88,410,53710,93,Severe,Delayed,7931.4,19987.1,Slow baggage handling and delayed arrival.,1.4
+PK-541,2025-06-14,June,Saturday,Toronto,Lahore,International,Airbus A320,Clear,747,109,180,60.56,665,72485,23,Minor,Delayed,33680.9,84875.9,"Average service, nothing special.",4.2
+PK-542,2025-03-14,March,Friday,Multan,Toronto,International,Boeing 737,Rain,740,101,160,63.12,1158,116958,47,Moderate,Delayed,32892.3,82888.6,"Terrible delay due to weather, poor communication at gate.",2.5
+PK-543,2025-09-24,September,Wednesday,Lahore,Riyadh,International,Boeing 737,Storm,224,152,160,95.0,659,100168,80,Severe,Delayed,9063.9,22841.0,Slow baggage handling and delayed arrival.,1.8
+PK-544,2025-10-05,October,Sunday,Islamabad,London,International,Boeing 777,Cloudy,591,260,390,66.67,665,172900,0,No Delay,On-Time,67534.3,170186.4,"Excellent flight, very helpful staff and efficient check-in.",4.3
+PK-545,2025-12-28,December,Sunday,Quetta,London,International,Boeing 777,Cloudy,503,314,390,80.51,749,235186,0,No Delay,On-Time,61338.2,154572.3,Quick boarding and pleasant service throughout.,3.9
+PK-546,2025-06-21,June,Saturday,Islamabad,Quetta,Domestic,Airbus A320,Rain,119,123,180,68.33,146,17958,80,Severe,Delayed,4888.1,12318.0,Slow baggage handling and delayed arrival.,2.2
+PK-547,2026-06-06,June,Saturday,London,Karachi,International,Boeing 777,Clear,629,335,390,85.9,1423,476705,0,No Delay,On-Time,75466.9,190176.6,Standard flight experience.,4.6
+PK-548,2025-10-12,October,Sunday,London,Multan,International,Boeing 737,Cloudy,478,131,160,81.88,722,94582,0,No Delay,On-Time,19645.9,49507.7,"Great experience, clean cabin and comfortable seats.",5.0
+PK-549,2025-06-06,June,Friday,Karachi,Jeddah,International,Boeing 737,Storm,219,124,160,77.5,501,62124,64,Moderate,Delayed,9530.2,24016.1,Late departure and uncomfortable waiting experience.,3.1
+PK-550,2026-06-09,June,Tuesday,Islamabad,Karachi,Domestic,Airbus A320,Rain,80,135,180,75.0,137,18495,27,Minor,Delayed,3646.2,9188.4,"Average service, nothing special.",3.3
+PK-551,2026-05-20,May,Wednesday,Toronto,Karachi,International,Boeing 777,Cloudy,533,301,390,77.18,729,219429,57,Moderate,Delayed,56755.8,143024.6,"Terrible delay due to weather, poor communication at gate.",2.5
+PK-552,2025-09-30,September,Tuesday,Lahore,London,International,Airbus A320,Fog,679,146,180,81.11,941,137386,53,Moderate,Delayed,31412.2,79158.7,Slow baggage handling and delayed arrival.,3.1
+PK-553,2025-01-14,January,Tuesday,Karachi,Jeddah,International,Boeing 777,Cloudy,260,313,390,80.26,602,188426,61,Moderate,Delayed,29927.5,75417.3,Flight operated as scheduled.,3.4
+PK-554,2025-11-22,November,Saturday,London,Islamabad,International,Boeing 737,Clear,770,119,160,74.38,1233,146727,0,No Delay,On-Time,34813.6,87730.3,"Great experience, clean cabin and comfortable seats.",4.2
+PK-555,2025-10-31,October,Friday,Islamabad,Karachi,Domestic,Airbus A320,Storm,84,145,180,80.56,154,22330,88,Severe,Delayed,3814.2,9611.8,Slow baggage handling and delayed arrival.,1.3
+PK-556,2025-03-22,March,Saturday,Jeddah,Lahore,International,Boeing 777,Clear,171,260,390,66.67,657,170820,0,No Delay,On-Time,19561.2,49294.2,"Wonderful journey, satisfied with the overall comfort.",4.0
+PK-557,2025-12-13,December,Saturday,Peshawar,Dubai,International,Boeing 737,Clear,226,139,160,86.88,556,77284,12,Minor,Delayed,9702.5,24450.3,Standard flight experience.,3.9
+PK-558,2026-04-05,April,Sunday,Peshawar,London,International,Airbus A320,Clear,602,141,180,78.33,806,113646,0,No Delay,On-Time,26264.2,66185.8,"Wonderful journey, satisfied with the overall comfort.",4.6
+PK-559,2025-02-27,February,Thursday,Peshawar,Toronto,International,Airbus A320,Clear,458,175,180,97.22,702,122850,0,No Delay,On-Time,19186.9,48351.0,Standard flight experience.,4.4
+PK-560,2026-01-30,January,Friday,Multan,Karachi,Domestic,Airbus A320,Fog,97,161,180,89.44,279,44919,60,Moderate,Delayed,4138.3,10428.5,Slow baggage handling and delayed arrival.,2.2
+PK-561,2025-03-18,March,Tuesday,Riyadh,Doha,International,Boeing 737,Fog,167,110,160,68.75,624,68640,47,Moderate,Delayed,7097.4,17885.4,"Average service, nothing special.",3.5
+PK-562,2026-02-13,February,Friday,Quetta,Dubai,International,Airbus A320,Clear,211,156,180,86.67,526,82056,20,Minor,Delayed,9046.8,22797.9,"Average service, nothing special.",3.4
+PK-563,2025-08-17,August,Sunday,Lahore,Toronto,International,Airbus A320,Clear,451,81,180,45.0,678,54918,0,No Delay,On-Time,18676.8,47065.5,Standard flight experience.,4.8
+PK-564,2025-01-04,January,Saturday,Jeddah,Toronto,International,Airbus A320,Rain,556,146,180,81.11,1258,183668,67,Moderate,Delayed,24280.4,61186.6,Flight was delayed and boarding was slow and frustrating.,2.4
+PK-565,2026-06-12,June,Friday,Multan,Quetta,Domestic,Boeing 737,Cloudy,109,127,160,79.38,171,21717,23,Minor,Delayed,4562.2,11496.7,"Excellent flight, very helpful staff and efficient check-in.",4.4
+PK-566,2025-04-01,April,Tuesday,Toronto,Quetta,International,Airbus A320,Clear,738,157,180,87.22,948,148836,0,No Delay,On-Time,30323.4,76415.0,"Excellent flight, very helpful staff and efficient check-in.",4.2
+PK-567,2025-11-22,November,Saturday,Islamabad,Dubai,International,Airbus A320,Fog,261,146,180,81.11,380,55480,37,Moderate,Delayed,10921.4,27521.9,Slow baggage handling and delayed arrival.,2.8
+PK-568,2025-04-10,April,Thursday,Quetta,Lahore,Domestic,Airbus A320,Clear,68,119,180,66.11,193,22967,0,No Delay,On-Time,2786.2,7021.2,Standard flight experience.,4.1
+PK-569,2026-05-25,May,Monday,Riyadh,Karachi,International,Boeing 737,Fog,234,153,160,95.62,334,51102,57,Moderate,Delayed,9413.9,23723.0,Late departure and uncomfortable waiting experience.,3.1
+PK-570,2026-02-08,February,Sunday,Islamabad,Karachi,Domestic,ATR 72,Clear,76,68,70,97.14,211,14348,0,No Delay,On-Time,1111.5,2801.0,"Wonderful journey, satisfied with the overall comfort.",3.8
+PK-571,2026-03-16,March,Monday,Karachi,Dubai,International,Boeing 777,Clear,212,253,390,64.87,441,111573,0,No Delay,On-Time,24496.2,61730.4,"Average service, nothing special.",4.4
+PK-572,2025-08-24,August,Sunday,Riyadh,Toronto,International,Boeing 737,Storm,601,114,160,71.25,982,111948,82,Severe,Delayed,26987.2,68007.7,Late departure and uncomfortable waiting experience.,1.8
+PK-573,2025-09-13,September,Saturday,Toronto,Lahore,International,Airbus A320,Cloudy,589,160,180,88.89,1079,172640,27,Minor,Delayed,26784.3,67496.4,"Average service, nothing special.",3.0
+PK-574,2025-12-13,December,Saturday,Karachi,Multan,Domestic,ATR 72,Clear,114,42,70,60.0,104,4368,9,Minor,Delayed,1538.7,3877.5,"Average service, nothing special.",4.3
+PK-575,2026-03-05,March,Thursday,Toronto,Islamabad,International,Boeing 777,Clear,639,194,390,49.74,1410,273540,13,Minor,Delayed,75654.9,190650.3,Flight was delayed and boarding was slow and frustrating.,3.4
+PK-576,2026-04-08,April,Wednesday,Toronto,London,International,Airbus A320,Clear,519,118,180,65.56,795,93810,13,Minor,Delayed,24088.0,60701.8,"Great experience, clean cabin and comfortable seats.",3.1
+PK-577,2025-01-10,January,Friday,Islamabad,Quetta,Domestic,Boeing 737,Clear,89,114,160,71.25,273,31122,13,Minor,Delayed,3699.9,9323.7,Flight operated as scheduled.,4.0
+PK-578,2025-12-29,December,Monday,London,Multan,International,Boeing 777,Clear,664,350,390,89.74,992,347200,39,Moderate,Delayed,76367.4,192445.8,Late departure and uncomfortable waiting experience.,2.4
+PK-579,2025-03-01,March,Saturday,Jeddah,Multan,International,Boeing 777,Clear,243,269,390,68.97,711,191259,29,Minor,Delayed,27560.4,69452.2,"Wonderful journey, satisfied with the overall comfort.",3.8
+PK-580,2025-06-07,June,Saturday,Lahore,Quetta,Domestic,Airbus A320,Clear,100,133,180,73.89,230,30590,0,No Delay,On-Time,4099.9,10331.7,"Average service, nothing special.",4.0
+PK-581,2026-03-29,March,Sunday,Lahore,Karachi,Domestic,Airbus A320,Clear,120,134,180,74.44,212,28408,0,No Delay,On-Time,5112.3,12883.0,Quick boarding and pleasant service throughout.,4.6
+PK-582,2025-05-17,May,Saturday,Multan,Lahore,Domestic,Boeing 737,Rain,57,117,160,73.12,128,14976,65,Moderate,Delayed,2250.5,5671.3,Slow baggage handling and delayed arrival.,3.0
+PK-583,2026-03-12,March,Thursday,Multan,Doha,International,Airbus A320,Fog,153,136,180,75.56,631,85816,45,Moderate,Delayed,7028.4,17711.6,Slow baggage handling and delayed arrival.,2.5
+PK-584,2025-09-10,September,Wednesday,Quetta,Islamabad,Domestic,Airbus A320,Clear,123,112,180,62.22,210,23520,26,Minor,Delayed,5581.6,14065.6,Quick boarding and pleasant service throughout.,3.3
+PK-585,2025-05-08,May,Thursday,Dubai,Doha,International,Boeing 737,Clear,245,153,160,95.62,668,102204,0,No Delay,On-Time,10459.0,26356.7,Quick boarding and pleasant service throughout.,4.8
+PK-586,2025-07-02,July,Wednesday,Lahore,London,International,Airbus A320,Clear,476,87,180,48.33,1206,104922,0,No Delay,On-Time,20208.5,50925.4,"Wonderful journey, satisfied with the overall comfort.",4.6
+PK-587,2025-10-17,October,Friday,Peshawar,Islamabad,Domestic,ATR 72,Fog,91,51,70,72.86,277,14127,39,Moderate,Delayed,1273.8,3210.0,Slow baggage handling and delayed arrival.,3.4
+PK-588,2026-02-22,February,Sunday,Lahore,Jeddah,International,Boeing 737,Clear,197,134,160,83.75,664,88976,0,No Delay,On-Time,7899.0,19905.5,"Great experience, clean cabin and comfortable seats.",4.3
+PK-589,2025-11-27,November,Thursday,Multan,Toronto,International,Airbus A320,Rain,759,149,180,82.78,701,104449,38,Moderate,Delayed,35642.4,89818.8,"Average service, nothing special.",2.3
+PK-590,2026-05-25,May,Monday,Jeddah,Peshawar,International,Boeing 777,Clear,242,247,390,63.33,478,118066,22,Minor,Delayed,27763.0,69962.8,Standard flight experience.,3.9
+PK-591,2026-04-19,April,Sunday,Riyadh,Doha,International,Airbus A320,Clear,260,93,180,51.67,482,44826,10,Minor,Delayed,11850.7,29863.8,"Average service, nothing special.",4.2
+PK-592,2026-02-16,February,Monday,Quetta,Karachi,Domestic,Airbus A320,Cloudy,102,155,180,86.11,276,42780,32,Moderate,Delayed,4556.3,11481.9,Standard flight experience.,2.4
+PK-593,2025-11-26,November,Wednesday,Jeddah,Peshawar,International,Airbus A320,Clear,253,108,180,60.0,663,71604,0,No Delay,On-Time,11770.8,29662.4,Flight operated as scheduled.,4.2
+PK-594,2025-06-08,June,Sunday,Jeddah,Doha,International,Airbus A320,Cloudy,248,109,180,60.56,333,36297,0,No Delay,On-Time,10450.5,26335.3,"Smooth flight and friendly crew, arrived on time.",4.2
+PK-595,2025-08-14,August,Thursday,Quetta,Doha,International,Boeing 777,Clear,154,295,390,75.64,523,154285,24,Minor,Delayed,18766.4,47291.3,"Average service, nothing special.",3.7
+PK-596,2025-03-06,March,Thursday,Dubai,Islamabad,International,Boeing 777,Fog,192,235,390,60.26,680,159800,59,Moderate,Delayed,21411.4,53956.7,"Terrible delay due to weather, poor communication at gate.",3.0
+PK-597,2025-07-24,July,Thursday,Peshawar,Doha,International,Boeing 777,Clear,176,253,390,64.87,375,94875,0,No Delay,On-Time,20899.9,52667.7,"Smooth flight and friendly crew, arrived on time.",4.5
+PK-598,2026-05-21,May,Thursday,Peshawar,Islamabad,Domestic,ATR 72,Clear,126,58,70,82.86,179,10382,59,Moderate,Delayed,1684.5,4244.9,Standard flight experience.,2.1
+PK-599,2025-08-21,August,Thursday,Lahore,Jeddah,International,Boeing 777,Rain,211,296,390,75.9,576,170496,34,Moderate,Delayed,23236.0,58554.7,Standard flight experience.,3.2
+PK-600,2025-03-04,March,Tuesday,Riyadh,Islamabad,International,Airbus A320,Cloudy,269,165,180,91.67,493,81345,29,Minor,Delayed,11717.5,29528.1,Standard flight experience.,3.9
+PK-601,2025-12-22,December,Monday,London,Peshawar,International,Boeing 777,Clear,655,262,390,67.18,1281,335622,0,No Delay,On-Time,69606.7,175408.9,"Excellent flight, very helpful staff and efficient check-in.",4.8
+PK-602,2026-06-10,June,Wednesday,Karachi,Lahore,Domestic,Airbus A320,Clear,78,142,180,78.89,206,29252,16,Minor,Delayed,3261.8,8219.7,"Great experience, clean cabin and comfortable seats.",3.2
+PK-603,2026-04-19,April,Sunday,Islamabad,Lahore,Domestic,Airbus A320,Storm,78,162,180,90.0,169,27378,96,Severe,Delayed,3613.6,9106.3,"Terrible delay due to weather, poor communication at gate.",1.4
+PK-604,2025-05-30,May,Friday,London,Quetta,International,Boeing 737,Rain,702,118,160,73.75,746,88028,97,Severe,Delayed,29716.4,74885.3,Late departure and uncomfortable waiting experience.,1.3
+PK-605,2025-09-05,September,Friday,Karachi,Jeddah,International,Airbus A320,Storm,172,137,180,76.11,459,62883,57,Moderate,Delayed,7717.6,19448.4,"Terrible delay due to weather, poor communication at gate.",2.8
+PK-606,2025-10-17,October,Friday,Quetta,Peshawar,Domestic,Airbus A320,Cloudy,72,104,180,57.78,176,18304,15,Minor,Delayed,3027.8,7630.1,"Great experience, clean cabin and comfortable seats.",4.0
+PK-607,2025-05-16,May,Friday,Quetta,London,International,Boeing 737,Clear,499,116,160,72.5,997,115652,15,Minor,Delayed,20668.3,52084.1,"Wonderful journey, satisfied with the overall comfort.",4.3
+PK-608,2025-05-27,May,Tuesday,Riyadh,Peshawar,International,Boeing 737,Clear,152,142,160,88.75,609,86478,42,Moderate,Delayed,6889.4,17361.3,Flight operated as scheduled.,3.3
+PK-609,2025-05-10,May,Saturday,Doha,Toronto,International,Boeing 737,Clear,733,94,160,58.75,1305,122670,0,No Delay,On-Time,32389.2,81620.8,Quick boarding and pleasant service throughout.,4.0
+PK-610,2026-06-28,June,Sunday,Riyadh,Peshawar,International,Boeing 737,Clear,246,97,160,60.62,644,62468,14,Minor,Delayed,10750.8,27092.0,"Smooth flight and friendly crew, arrived on time.",3.8
+PK-611,2026-02-12,February,Thursday,Toronto,Jeddah,International,Airbus A320,Cloudy,700,135,180,75.0,975,131625,46,Moderate,Delayed,30463.2,76767.3,Slow baggage handling and delayed arrival.,2.1
+PK-612,2026-04-05,April,Sunday,Doha,Quetta,International,Airbus A320,Storm,259,146,180,81.11,681,99426,80,Severe,Delayed,10803.7,27225.3,"Terrible delay due to weather, poor communication at gate.",1.8
+PK-613,2026-03-22,March,Sunday,London,Multan,International,Airbus A320,Fog,458,116,180,64.44,1335,154860,105,Severe,Delayed,20355.0,51294.6,"Terrible delay due to weather, poor communication at gate.",1.5
+PK-614,2026-06-08,June,Monday,Peshawar,London,International,Boeing 777,Fog,703,296,390,75.9,1036,306656,51,Moderate,Delayed,82894.4,208893.9,Standard flight experience.,2.1
+PK-615,2025-02-27,February,Thursday,Islamabad,Quetta,Domestic,Airbus A320,Cloudy,55,125,180,69.44,190,23750,13,Minor,Delayed,2610.2,6577.7,Standard flight experience.,3.6
+PK-616,2026-04-27,April,Monday,Doha,Jeddah,International,Boeing 777,Rain,220,342,390,87.69,428,146376,64,Moderate,Delayed,26176.1,65963.8,Flight operated as scheduled.,2.3
+PK-617,2025-02-06,February,Thursday,Karachi,London,International,Airbus A320,Cloudy,456,134,180,74.44,1132,151688,0,No Delay,On-Time,20570.9,51838.7,"Smooth flight and friendly crew, arrived on time.",3.8
+PK-618,2025-09-17,September,Wednesday,Islamabad,Jeddah,International,Airbus A320,Clear,167,134,180,74.44,658,88172,44,Moderate,Delayed,7812.3,19687.0,"Terrible delay due to weather, poor communication at gate.",2.2
+PK-619,2025-11-21,November,Friday,Jeddah,Lahore,International,Boeing 777,Cloudy,244,357,390,91.54,310,110670,20,Minor,Delayed,29197.3,73577.2,"Terrible delay due to weather, poor communication at gate.",3.2
+PK-620,2025-07-15,July,Tuesday,London,Lahore,International,Boeing 737,Clear,566,120,160,75.0,786,94320,0,No Delay,On-Time,25407.1,64025.9,Standard flight experience.,4.3
+PK-621,2025-03-21,March,Friday,Karachi,London,International,Boeing 777,Clear,523,246,390,63.08,1259,309714,0,No Delay,On-Time,58943.2,148536.9,Flight operated as scheduled.,4.2
+PK-622,2025-04-15,April,Tuesday,Karachi,Islamabad,Domestic,ATR 72,Clear,80,47,70,67.14,196,9212,0,No Delay,On-Time,1116.5,2813.6,Flight operated as scheduled.,3.8
+PK-623,2026-03-27,March,Friday,Lahore,Quetta,Domestic,ATR 72,Fog,69,59,70,84.29,275,16225,55,Moderate,Delayed,951.3,2397.3,"Average service, nothing special.",2.3
+PK-624,2025-06-24,June,Tuesday,Quetta,Lahore,Domestic,Airbus A320,Clear,102,126,180,70.0,197,24822,0,No Delay,On-Time,4348.7,10958.7,Flight operated as scheduled.,4.6
+PK-625,2025-06-19,June,Thursday,Multan,Karachi,Domestic,ATR 72,Fog,93,65,70,92.86,194,12610,129,Severe,Delayed,1210.8,3051.2,Flight was delayed and boarding was slow and frustrating.,2.2
+PK-626,2026-05-20,May,Wednesday,Doha,London,International,Boeing 777,Clear,559,321,390,82.31,988,317148,14,Minor,Delayed,65836.1,165907.0,Flight was delayed and boarding was slow and frustrating.,3.5
+PK-627,2025-03-20,March,Thursday,London,Islamabad,International,Airbus A320,Fog,456,171,180,95.0,1363,233073,134,Severe,Delayed,21529.0,54253.1,Slow baggage handling and delayed arrival.,2.4
+PK-628,2026-05-15,May,Friday,Quetta,Multan,Domestic,Boeing 737,Rain,123,109,160,68.12,199,21691,36,Moderate,Delayed,5357.3,13500.4,Flight operated as scheduled.,2.6
+PK-629,2026-05-18,May,Monday,Toronto,London,International,Airbus A320,Cloudy,507,126,180,70.0,792,99792,0,No Delay,On-Time,22695.1,57191.7,"Average service, nothing special.",4.3
+PK-630,2025-11-23,November,Sunday,Dubai,London,International,Boeing 777,Cloudy,760,263,390,67.44,1259,331117,0,No Delay,On-Time,83783.9,211135.4,"Average service, nothing special.",4.5
+PK-631,2025-04-01,April,Tuesday,Lahore,Karachi,Domestic,Boeing 737,Clear,101,123,160,76.88,190,23370,0,No Delay,On-Time,4580.5,11542.9,Quick boarding and pleasant service throughout.,4.0
+PK-632,2025-03-27,March,Thursday,Toronto,Peshawar,International,Boeing 737,Clear,778,126,160,78.75,850,107100,0,No Delay,On-Time,31865.8,80301.8,"Wonderful journey, satisfied with the overall comfort.",4.9
+PK-633,2025-06-05,June,Thursday,Karachi,Lahore,Domestic,Airbus A320,Cloudy,85,117,180,65.0,184,21528,0,No Delay,On-Time,3465.4,8732.8,"Smooth flight and friendly crew, arrived on time.",4.0
+PK-634,2025-11-12,November,Wednesday,Toronto,Dubai,International,Boeing 777,Clear,701,294,390,75.38,1000,294000,0,No Delay,On-Time,83743.8,211034.4,"Excellent flight, very helpful staff and efficient check-in.",4.2
+PK-635,2025-03-25,March,Tuesday,Lahore,Quetta,Domestic,Airbus A320,Fog,113,151,180,83.89,226,34126,40,Moderate,Delayed,4844.5,12208.1,Standard flight experience.,2.9
+PK-636,2025-09-06,September,Saturday,London,Peshawar,International,Airbus A320,Rain,677,148,180,82.22,1228,181744,57,Moderate,Delayed,28376.2,71508.0,Slow baggage handling and delayed arrival.,3.0
+PK-637,2025-03-05,March,Wednesday,Doha,Riyadh,International,Boeing 777,Clear,276,390,390,100.0,548,213720,16,Minor,Delayed,33360.4,84068.2,Standard flight experience.,3.2
+PK-638,2025-10-22,October,Wednesday,Riyadh,London,International,Boeing 777,Clear,585,338,390,86.67,1411,476918,0,No Delay,On-Time,70808.0,178436.2,"Wonderful journey, satisfied with the overall comfort.",5.0
+PK-639,2025-01-12,January,Sunday,Lahore,London,International,Boeing 737,Rain,450,123,160,76.88,704,86592,49,Moderate,Delayed,19570.1,49316.7,Standard flight experience.,2.4
+PK-640,2026-01-23,January,Friday,Riyadh,Doha,International,Boeing 777,Clear,283,314,390,80.51,346,108644,0,No Delay,On-Time,30389.2,76580.8,"Excellent flight, very helpful staff and efficient check-in.",4.9
+PK-641,2025-01-31,January,Friday,Multan,Islamabad,Domestic,Airbus A320,Cloudy,97,155,180,86.11,246,38130,0,No Delay,On-Time,4207.7,10603.4,Flight operated as scheduled.,4.2
+PK-642,2025-04-17,April,Thursday,Quetta,Jeddah,International,Airbus A320,Clear,222,142,180,78.89,573,81366,39,Moderate,Delayed,9215.6,23223.3,Slow baggage handling and delayed arrival.,2.3
+PK-643,2025-04-06,April,Sunday,Quetta,Riyadh,International,Boeing 777,Rain,181,263,390,67.44,673,176999,36,Moderate,Delayed,19778.4,49841.6,Late departure and uncomfortable waiting experience.,2.1
+PK-644,2026-03-30,March,Monday,Lahore,Toronto,International,Airbus A320,Clear,455,169,180,93.89,932,157508,0,No Delay,On-Time,20934.3,52754.4,Flight operated as scheduled.,4.6
+PK-645,2025-01-30,January,Thursday,Toronto,London,International,Boeing 777,Cloudy,763,369,390,94.62,1167,430623,53,Moderate,Delayed,86943.6,219097.9,Flight operated as scheduled.,3.2
+PK-646,2025-08-23,August,Saturday,Peshawar,Lahore,Domestic,Boeing 737,Storm,90,121,160,75.62,128,15488,62,Moderate,Delayed,3555.7,8960.4,Flight was delayed and boarding was slow and frustrating.,3.5
+PK-647,2025-11-19,November,Wednesday,Jeddah,Multan,International,Boeing 777,Cloudy,187,268,390,68.72,445,119260,38,Moderate,Delayed,19804.7,49907.8,Late departure and uncomfortable waiting experience.,2.3
+PK-648,2025-10-09,October,Thursday,Toronto,London,International,Boeing 737,Cloudy,500,130,160,81.25,792,102960,24,Minor,Delayed,19533.5,49224.4,"Smooth flight and friendly crew, arrived on time.",4.0
+PK-649,2026-01-07,January,Wednesday,Lahore,Quetta,Domestic,Boeing 737,Clear,59,126,160,78.75,117,14742,10,Minor,Delayed,2318.1,5841.6,Flight operated as scheduled.,4.3
+PK-650,2026-03-15,March,Sunday,Riyadh,Islamabad,International,Boeing 777,Clear,157,316,390,81.03,319,100804,12,Minor,Delayed,18266.2,46030.8,"Smooth flight and friendly crew, arrived on time.",3.5
+PK-651,2025-08-03,August,Sunday,Karachi,Toronto,International,Boeing 777,Fog,564,282,390,72.31,858,241956,44,Moderate,Delayed,63947.9,161148.7,Flight operated as scheduled.,3.1
+PK-652,2026-03-29,March,Sunday,London,Islamabad,International,Airbus A320,Clear,596,175,180,97.22,1338,234150,0,No Delay,On-Time,25411.1,64036.0,"Wonderful journey, satisfied with the overall comfort.",4.0
+PK-653,2025-06-23,June,Monday,Peshawar,Doha,International,Airbus A320,Fog,220,167,180,92.78,474,79158,56,Moderate,Delayed,9166.6,23099.8,Standard flight experience.,2.9
+PK-654,2026-06-22,June,Monday,Multan,Lahore,Domestic,Airbus A320,Clear,61,163,180,90.56,178,29014,0,No Delay,On-Time,2890.6,7284.3,"Excellent flight, very helpful staff and efficient check-in.",4.0
+PK-655,2025-10-03,October,Friday,Islamabad,Doha,International,Boeing 737,Clear,229,110,160,68.75,391,43010,15,Minor,Delayed,9282.1,23390.9,Quick boarding and pleasant service throughout.,3.3
+PK-656,2026-02-06,February,Friday,Lahore,Toronto,International,Boeing 777,Fog,688,290,390,74.36,924,267960,184,Severe,Delayed,77180.0,194493.6,Late departure and uncomfortable waiting experience.,2.0
+PK-657,2026-04-23,April,Thursday,Peshawar,Dubai,International,Airbus A320,Cloudy,201,155,180,86.11,302,46810,20,Minor,Delayed,8985.4,22643.2,"Terrible delay due to weather, poor communication at gate.",4.4
+PK-658,2026-03-09,March,Monday,Jeddah,Dubai,International,Boeing 777,Clear,168,252,390,64.62,469,118188,0,No Delay,On-Time,18857.0,47519.6,"Great experience, clean cabin and comfortable seats.",4.9
+PK-659,2026-04-10,April,Friday,Doha,London,International,Airbus A320,Clear,542,160,180,88.89,925,148000,0,No Delay,On-Time,23328.5,58787.8,Standard flight experience.,4.0
+PK-660,2025-10-20,October,Monday,Toronto,London,International,Airbus A320,Clear,649,128,180,71.11,1179,150912,0,No Delay,On-Time,30288.7,76327.5,"Average service, nothing special.",4.4
+PK-661,2025-01-24,January,Friday,Karachi,Quetta,Domestic,Airbus A320,Storm,119,126,180,70.0,90,11340,73,Moderate,Delayed,5529.8,13935.1,"Terrible delay due to weather, poor communication at gate.",2.6
+PK-662,2025-09-27,September,Saturday,Doha,Peshawar,International,Boeing 777,Storm,253,273,390,70.0,589,160797,100,Severe,Delayed,28138.9,70910.0,Late departure and uncomfortable waiting experience.,2.3
+PK-663,2025-04-10,April,Thursday,Multan,Peshawar,Domestic,ATR 72,Cloudy,98,47,70,67.14,263,12361,15,Minor,Delayed,1353.1,3409.8,Standard flight experience.,3.7
+PK-664,2026-05-01,May,Friday,Quetta,Karachi,Domestic,Boeing 737,Cloudy,88,117,160,73.12,262,30654,64,Moderate,Delayed,3434.4,8654.7,Late departure and uncomfortable waiting experience.,2.1
+PK-665,2025-05-10,May,Saturday,Jeddah,Quetta,International,Airbus A320,Cloudy,249,168,180,93.33,685,115080,28,Minor,Delayed,10851.6,27346.0,"Average service, nothing special.",3.1
+PK-666,2025-05-05,May,Monday,Doha,Quetta,International,Airbus A320,Cloudy,226,136,180,75.56,555,75480,33,Moderate,Delayed,10115.3,25490.6,Flight was delayed and boarding was slow and frustrating.,2.5
+PK-667,2025-05-17,May,Saturday,Karachi,Peshawar,Domestic,ATR 72,Clear,86,46,70,65.71,274,12604,0,No Delay,On-Time,1236.5,3116.0,"Excellent flight, very helpful staff and efficient check-in.",4.7
+PK-668,2025-12-17,December,Wednesday,Multan,Karachi,Domestic,Airbus A320,Rain,67,148,180,82.22,164,24272,26,Minor,Delayed,2889.3,7281.0,Flight operated as scheduled.,3.1
+PK-669,2025-11-08,November,Saturday,Dubai,Toronto,International,Airbus A320,Cloudy,587,156,180,86.67,1437,224172,0,No Delay,On-Time,25251.0,63632.5,Flight operated as scheduled.,4.0
+PK-670,2026-06-03,June,Wednesday,Jeddah,Toronto,International,Boeing 777,Rain,493,323,390,82.82,756,244188,41,Moderate,Delayed,52299.1,131793.7,Flight was delayed and boarding was slow and frustrating.,3.1
+PK-671,2025-08-16,August,Saturday,Islamabad,Toronto,International,Boeing 777,Fog,527,265,390,67.95,931,246715,133,Severe,Delayed,64181.7,161737.9,"Disappointing delay, missed my connecting plans.",1.8
+PK-672,2025-06-04,June,Wednesday,Doha,London,International,Airbus A320,Rain,775,173,180,96.11,1112,192376,25,Minor,Delayed,36105.5,90985.9,Flight operated as scheduled.,3.6
+PK-673,2025-01-27,January,Monday,Doha,London,International,Airbus A320,Rain,445,143,180,79.44,1163,166309,34,Moderate,Delayed,19723.0,49702.0,"Terrible delay due to weather, poor communication at gate.",3.4
+PK-674,2025-01-04,January,Saturday,Lahore,Riyadh,International,Airbus A320,Fog,174,114,180,63.33,316,36024,38,Moderate,Delayed,7109.3,17915.4,"Average service, nothing special.",3.2
+PK-675,2025-07-23,July,Wednesday,Karachi,Jeddah,International,Boeing 737,Fog,225,135,160,84.38,631,85185,70,Moderate,Delayed,9625.5,24256.3,Flight operated as scheduled.,3.6
+PK-676,2026-05-21,May,Thursday,Toronto,Doha,International,Airbus A320,Fog,576,170,180,94.44,808,137360,40,Moderate,Delayed,23715.2,59762.3,Late departure and uncomfortable waiting experience.,2.1
+PK-677,2025-10-13,October,Monday,Karachi,Jeddah,International,Boeing 777,Cloudy,274,344,390,88.21,616,211904,0,No Delay,On-Time,33558.5,84567.4,Flight operated as scheduled.,4.1
+PK-678,2026-05-03,May,Sunday,Doha,London,International,Boeing 777,Clear,700,376,390,96.41,1366,513616,71,Moderate,Delayed,81952.1,206519.3,"Terrible delay due to weather, poor communication at gate.",3.2
+PK-679,2025-02-25,February,Tuesday,Quetta,Karachi,Domestic,Boeing 737,Rain,103,141,160,88.12,148,20868,51,Moderate,Delayed,4106.7,10348.9,Flight operated as scheduled.,3.5
+PK-680,2025-02-20,February,Thursday,Islamabad,Karachi,Domestic,Airbus A320,Rain,76,149,180,82.78,234,34866,25,Minor,Delayed,3402.6,8574.6,"Wonderful journey, satisfied with the overall comfort.",3.1
+PK-681,2026-04-01,April,Wednesday,Islamabad,Jeddah,International,Boeing 777,Storm,161,227,390,58.21,418,94886,134,Severe,Delayed,18258.1,46010.4,"Disappointing delay, missed my connecting plans.",1.6
+PK-682,2025-02-28,February,Friday,Riyadh,Jeddah,International,Boeing 777,Clear,172,323,390,82.82,662,213826,0,No Delay,On-Time,18904.8,47640.1,Standard flight experience.,4.5
+PK-683,2025-01-29,January,Wednesday,Jeddah,Peshawar,International,Airbus A320,Storm,251,101,180,56.11,436,44036,67,Moderate,Delayed,11690.8,29460.8,Flight operated as scheduled.,3.4
+PK-684,2025-08-09,August,Saturday,Toronto,Jeddah,International,Boeing 777,Rain,779,280,390,71.79,1020,285600,116,Severe,Delayed,84316.7,212478.1,Flight was delayed and boarding was slow and frustrating.,1.8
+PK-685,2026-05-20,May,Wednesday,Doha,Dubai,International,Boeing 777,Clear,277,347,390,88.97,522,181134,30,Moderate,Delayed,33181.6,83617.6,"Disappointing delay, missed my connecting plans.",3.2
+PK-686,2026-01-12,January,Monday,London,Doha,International,Boeing 777,Rain,564,291,390,74.62,700,203700,70,Moderate,Delayed,60446.3,152324.7,"Disappointing delay, missed my connecting plans.",3.3
+PK-687,2025-02-24,February,Monday,Dubai,Islamabad,International,Airbus A320,Clear,192,123,180,68.33,413,50799,10,Minor,Delayed,8915.0,22465.8,"Excellent flight, very helpful staff and efficient check-in.",3.5
+PK-688,2026-04-03,April,Friday,Multan,Lahore,Domestic,Airbus A320,Cloudy,109,135,180,75.0,137,18495,0,No Delay,On-Time,4927.2,12416.5,"Average service, nothing special.",4.6
+PK-689,2026-04-06,April,Monday,Peshawar,Doha,International,Airbus A320,Cloudy,226,163,180,90.56,678,110514,0,No Delay,On-Time,9464.2,23849.8,"Average service, nothing special.",4.2
+PK-690,2026-03-14,March,Saturday,Doha,Islamabad,International,Boeing 737,Fog,171,110,160,68.75,472,51920,42,Moderate,Delayed,6859.6,17286.2,Standard flight experience.,3.4
+PK-691,2026-05-08,May,Friday,Toronto,Lahore,International,Airbus A320,Fog,448,149,180,82.78,991,147659,44,Moderate,Delayed,19755.3,49783.4,Flight was delayed and boarding was slow and frustrating.,3.0
+PK-692,2025-05-11,May,Sunday,Dubai,Karachi,International,Boeing 777,Cloudy,247,353,390,90.51,597,210741,19,Minor,Delayed,29887.8,75317.3,Quick boarding and pleasant service throughout.,3.9
+PK-693,2026-06-19,June,Friday,Islamabad,Doha,International,Airbus A320,Clear,190,105,180,58.33,477,50085,0,No Delay,On-Time,8503.6,21429.1,"Great experience, clean cabin and comfortable seats.",4.7
+PK-694,2025-06-25,June,Wednesday,Toronto,Peshawar,International,Airbus A320,Rain,512,104,180,57.78,828,86112,28,Minor,Delayed,22501.0,56702.5,"Wonderful journey, satisfied with the overall comfort.",4.2
+PK-695,2026-03-14,March,Saturday,Lahore,Toronto,International,Boeing 777,Cloudy,468,267,390,68.46,1328,354576,20,Minor,Delayed,49751.6,125374.0,Standard flight experience.,4.2
+PK-696,2025-11-13,November,Thursday,Multan,Dubai,International,Airbus A320,Clear,178,143,180,79.44,643,91949,23,Minor,Delayed,8205.2,20677.1,Standard flight experience.,3.9
+PK-697,2026-03-02,March,Monday,Doha,Dubai,International,Airbus A320,Clear,190,146,180,81.11,590,86140,0,No Delay,On-Time,8055.8,20300.6,Flight operated as scheduled.,4.5
+PK-698,2025-12-09,December,Tuesday,Doha,Riyadh,International,Boeing 777,Clear,261,281,390,72.05,659,185179,24,Minor,Delayed,27658.6,69699.7,"Excellent flight, very helpful staff and efficient check-in.",3.2
+PK-699,2025-12-17,December,Wednesday,Dubai,Multan,International,Boeing 777,Clear,264,352,390,90.26,556,195712,0,No Delay,On-Time,29134.8,73419.7,Flight operated as scheduled.,4.1
+PK-700,2025-12-03,December,Wednesday,Lahore,Peshawar,Domestic,Airbus A320,Clear,56,131,180,72.78,135,17685,21,Minor,Delayed,2596.5,6543.2,Flight operated as scheduled.,4.1
+PK-701,2026-03-02,March,Monday,Lahore,London,International,Airbus A320,Cloudy,452,177,180,98.33,784,138768,0,No Delay,On-Time,20371.8,51336.9,"Smooth flight and friendly crew, arrived on time.",4.3
+PK-702,2026-02-08,February,Sunday,Dubai,Multan,International,Airbus A320,Cloudy,223,149,180,82.78,457,68093,30,Moderate,Delayed,9145.2,23045.9,"Average service, nothing special.",2.2
+PK-703,2025-03-15,March,Saturday,Karachi,Toronto,International,Airbus A320,Clear,609,132,180,73.33,1425,188100,36,Moderate,Delayed,25880.6,65219.1,Standard flight experience.,2.6
+PK-704,2026-03-28,March,Saturday,Quetta,Karachi,Domestic,Airbus A320,Storm,90,125,180,69.44,279,34875,60,Moderate,Delayed,4122.0,10387.4,Flight was delayed and boarding was slow and frustrating.,2.8
+PK-705,2025-10-20,October,Monday,Doha,Lahore,International,Boeing 777,Cloudy,225,366,390,93.85,541,198006,0,No Delay,On-Time,23981.9,60434.4,Quick boarding and pleasant service throughout.,4.9
+PK-706,2025-06-26,June,Thursday,Toronto,Multan,International,Airbus A320,Storm,603,134,180,74.44,1200,160800,79,Severe,Delayed,26837.5,67630.5,Slow baggage handling and delayed arrival.,2.4
+PK-707,2025-10-08,October,Wednesday,Riyadh,Peshawar,International,Boeing 737,Cloudy,264,133,160,83.12,293,38969,24,Minor,Delayed,10309.1,25978.9,"Great experience, clean cabin and comfortable seats.",4.2
+PK-708,2026-06-12,June,Friday,Quetta,Riyadh,International,Boeing 777,Rain,204,311,390,79.74,609,189399,34,Moderate,Delayed,23933.3,60311.9,Flight operated as scheduled.,3.3
+PK-709,2026-04-14,April,Tuesday,Lahore,Dubai,International,Boeing 777,Fog,254,302,390,77.44,473,142846,100,Severe,Delayed,30978.4,78065.6,Slow baggage handling and delayed arrival.,1.2
+PK-710,2026-04-01,April,Wednesday,Jeddah,Lahore,International,Boeing 777,Clear,178,377,390,96.67,339,127803,0,No Delay,On-Time,19240.0,48484.8,Flight operated as scheduled.,4.9
+PK-711,2025-09-10,September,Wednesday,Toronto,Multan,International,Airbus A320,Clear,750,149,180,82.78,1241,184909,13,Minor,Delayed,30389.6,76581.8,Quick boarding and pleasant service throughout.,3.5
+PK-712,2026-03-05,March,Thursday,Dubai,Lahore,International,Airbus A320,Clear,210,154,180,85.56,490,75460,0,No Delay,On-Time,9756.1,24585.4,Quick boarding and pleasant service throughout.,3.8
+PK-713,2025-07-30,July,Wednesday,Karachi,Toronto,International,Boeing 737,Fog,485,127,160,79.38,839,106553,71,Moderate,Delayed,20054.3,50536.8,"Average service, nothing special.",2.5
+PK-714,2026-01-10,January,Saturday,Toronto,Riyadh,International,Boeing 737,Clear,709,122,160,76.25,830,101260,0,No Delay,On-Time,31772.3,80066.2,"Excellent flight, very helpful staff and efficient check-in.",4.0
+PK-715,2025-12-16,December,Tuesday,Karachi,Islamabad,Domestic,Airbus A320,Clear,115,117,180,65.0,224,26208,0,No Delay,On-Time,5348.3,13477.7,Standard flight experience.,3.8
+PK-716,2025-05-17,May,Saturday,Lahore,Doha,International,Airbus A320,Rain,281,85,180,47.22,304,25840,27,Minor,Delayed,11852.6,29868.6,"Average service, nothing special.",3.2
+PK-717,2025-05-26,May,Monday,Karachi,Lahore,Domestic,Airbus A320,Clear,101,128,180,71.11,123,15744,11,Minor,Delayed,4470.7,11266.2,"Terrible delay due to weather, poor communication at gate.",3.8
+PK-718,2025-02-03,February,Monday,Jeddah,Islamabad,International,Boeing 777,Clear,187,244,390,62.56,644,157136,0,No Delay,On-Time,23155.8,58352.6,"Smooth flight and friendly crew, arrived on time.",4.5
+PK-719,2025-03-18,March,Tuesday,Quetta,Doha,International,Boeing 737,Storm,161,132,160,82.5,480,63360,62,Moderate,Delayed,7046.2,17756.4,Late departure and uncomfortable waiting experience.,3.4
+PK-720,2025-08-25,August,Monday,Multan,Karachi,Domestic,ATR 72,Rain,92,43,70,61.43,159,6837,25,Minor,Delayed,1198.6,3020.5,"Terrible delay due to weather, poor communication at gate.",3.7
+PK-721,2025-09-18,September,Thursday,Karachi,Lahore,Domestic,Airbus A320,Rain,63,143,180,79.44,153,21879,47,Moderate,Delayed,2696.2,6794.4,Standard flight experience.,2.3
+PK-722,2025-04-01,April,Tuesday,London,Islamabad,International,Boeing 737,Clear,675,153,160,95.62,801,122553,23,Minor,Delayed,28985.8,73044.2,"Excellent flight, very helpful staff and efficient check-in.",3.5
+PK-723,2025-08-16,August,Saturday,Riyadh,Jeddah,International,Boeing 777,Rain,278,243,390,62.31,612,148716,32,Moderate,Delayed,30860.2,77767.7,"Average service, nothing special.",2.7
+PK-724,2025-11-26,November,Wednesday,Dubai,Karachi,International,Airbus A320,Rain,192,160,180,88.89,688,110080,104,Severe,Delayed,8233.2,20747.7,Slow baggage handling and delayed arrival.,2.0
+PK-725,2025-05-07,May,Wednesday,Doha,Riyadh,International,Airbus A320,Storm,214,150,180,83.33,264,39600,59,Moderate,Delayed,9253.6,23319.1,Standard flight experience.,3.6
+PK-726,2025-07-04,July,Friday,Dubai,Jeddah,International,Boeing 737,Clear,286,119,160,74.38,430,51170,55,Moderate,Delayed,12065.5,30405.1,Standard flight experience.,3.2
+PK-727,2025-07-20,July,Sunday,Islamabad,Karachi,Domestic,Airbus A320,Cloudy,108,155,180,86.11,224,34720,0,No Delay,On-Time,4475.3,11277.8,"Wonderful journey, satisfied with the overall comfort.",4.4
+PK-728,2025-10-03,October,Friday,Riyadh,Karachi,International,Boeing 737,Clear,216,103,160,64.38,622,64066,15,Minor,Delayed,9782.9,24652.9,"Excellent flight, very helpful staff and efficient check-in.",3.3
+PK-729,2025-07-20,July,Sunday,Dubai,Peshawar,International,Boeing 777,Clear,170,281,390,72.05,438,123078,0,No Delay,On-Time,20632.4,51993.6,"Excellent flight, very helpful staff and efficient check-in.",4.7
+PK-730,2026-02-07,February,Saturday,Quetta,Multan,Domestic,Airbus A320,Clear,122,153,180,85.0,137,20961,0,No Delay,On-Time,5536.0,13950.7,"Wonderful journey, satisfied with the overall comfort.",4.3
+PK-731,2025-06-28,June,Saturday,Multan,Toronto,International,Boeing 737,Cloudy,513,79,160,49.38,687,54273,0,No Delay,On-Time,21496.2,54170.4,"Great experience, clean cabin and comfortable seats.",4.3
+PK-732,2025-08-25,August,Monday,Multan,Quetta,Domestic,Boeing 737,Rain,126,105,160,65.62,183,19215,37,Moderate,Delayed,5166.8,13020.3,"Average service, nothing special.",3.3
+PK-733,2025-07-27,July,Sunday,Jeddah,Multan,International,Boeing 777,Clear,229,281,390,72.05,270,75870,0,No Delay,On-Time,24932.0,62828.6,"Great experience, clean cabin and comfortable seats.",4.9
+PK-734,2025-04-10,April,Thursday,Doha,Toronto,International,Boeing 777,Fog,521,273,390,70.0,952,259896,99,Severe,Delayed,59238.1,149280.0,Slow baggage handling and delayed arrival.,1.8
+PK-735,2026-01-10,January,Saturday,Lahore,Jeddah,International,Boeing 777,Clear,184,274,390,70.26,466,127684,16,Minor,Delayed,21001.8,52924.5,"Great experience, clean cabin and comfortable seats.",4.1
+PK-736,2025-05-09,May,Friday,Multan,Karachi,Domestic,ATR 72,Clear,116,61,70,87.14,177,10797,0,No Delay,On-Time,1500.8,3782.0,"Excellent flight, very helpful staff and efficient check-in.",4.1
+PK-737,2025-06-12,June,Thursday,Jeddah,Doha,International,Boeing 777,Rain,241,298,390,76.41,454,135292,46,Moderate,Delayed,27225.2,68607.5,Flight was delayed and boarding was slow and frustrating.,2.9
+PK-738,2026-03-09,March,Monday,Riyadh,Multan,International,Boeing 777,Fog,187,366,390,93.85,413,151158,51,Moderate,Delayed,22979.5,57908.3,Flight was delayed and boarding was slow and frustrating.,3.3
+PK-739,2026-06-03,June,Wednesday,Riyadh,Toronto,International,Airbus A320,Clear,659,127,180,70.56,997,126619,0,No Delay,On-Time,30028.4,75671.6,Flight operated as scheduled.,4.6
+PK-740,2026-01-02,January,Friday,Multan,London,International,Airbus A320,Clear,452,119,180,66.11,1217,144823,0,No Delay,On-Time,21326.4,53742.5,"Great experience, clean cabin and comfortable seats.",4.4
+PK-741,2026-05-16,May,Saturday,Jeddah,Karachi,International,Boeing 777,Cloudy,224,189,390,48.46,665,125685,25,Minor,Delayed,25259.3,63653.4,"Wonderful journey, satisfied with the overall comfort.",3.8
+PK-742,2026-04-12,April,Sunday,Quetta,Islamabad,Domestic,Boeing 737,Clear,111,111,160,69.38,200,22200,31,Moderate,Delayed,4668.9,11765.6,"Average service, nothing special.",2.7
+PK-743,2025-09-20,September,Saturday,Quetta,Doha,International,Airbus A320,Fog,197,144,180,80.0,528,76032,58,Moderate,Delayed,9196.1,23174.2,Standard flight experience.,3.0
+PK-744,2026-02-25,February,Wednesday,Toronto,London,International,Boeing 777,Rain,610,294,390,75.38,1045,307230,41,Moderate,Delayed,74855.9,188636.9,"Average service, nothing special.",2.8
+PK-745,2025-06-29,June,Sunday,Peshawar,Quetta,Domestic,Boeing 737,Cloudy,79,110,160,68.75,109,11990,16,Minor,Delayed,3392.0,8547.8,Standard flight experience.,4.2
+PK-746,2025-09-09,September,Tuesday,London,Peshawar,International,Boeing 737,Cloudy,519,113,160,70.62,814,91982,15,Minor,Delayed,23448.8,59091.0,"Average service, nothing special.",3.4
+PK-747,2025-10-20,October,Monday,Islamabad,Jeddah,International,Airbus A320,Rain,272,169,180,93.89,637,107653,26,Minor,Delayed,12271.6,30924.4,"Wonderful journey, satisfied with the overall comfort.",4.2
+PK-748,2026-06-09,June,Tuesday,Dubai,Peshawar,International,Airbus A320,Clear,278,137,180,76.11,709,97133,0,No Delay,On-Time,12478.6,31446.1,"Great experience, clean cabin and comfortable seats.",4.5
+PK-749,2026-04-09,April,Thursday,Lahore,Karachi,Domestic,Boeing 737,Cloudy,111,106,160,66.25,178,18868,0,No Delay,On-Time,4409.2,11111.2,"Great experience, clean cabin and comfortable seats.",3.8
+PK-750,2025-09-25,September,Thursday,Karachi,Dubai,International,Airbus A320,Storm,166,123,180,68.33,593,72939,54,Moderate,Delayed,7478.2,18845.1,"Disappointing delay, missed my connecting plans.",2.7
+PK-751,2025-12-23,December,Tuesday,Riyadh,Multan,International,Boeing 737,Cloudy,282,104,160,65.0,688,71552,20,Minor,Delayed,12560.4,31652.2,"Great experience, clean cabin and comfortable seats.",3.7
+PK-752,2025-04-21,April,Monday,Jeddah,Doha,International,Boeing 777,Clear,186,254,390,65.13,296,75184,14,Minor,Delayed,21030.6,52997.1,"Terrible delay due to weather, poor communication at gate.",3.6
+PK-753,2026-03-16,March,Monday,Quetta,Peshawar,Domestic,Boeing 737,Clear,63,122,160,76.25,188,22936,47,Moderate,Delayed,2567.3,6469.6,Slow baggage handling and delayed arrival.,2.8
+PK-754,2025-10-29,October,Wednesday,Jeddah,Toronto,International,Boeing 777,Clear,712,316,390,81.03,1300,410800,50,Moderate,Delayed,84370.4,212613.4,Late departure and uncomfortable waiting experience.,2.5
+PK-755,2025-10-18,October,Saturday,Riyadh,Karachi,International,Boeing 737,Cloudy,189,104,160,65.0,462,48048,47,Moderate,Delayed,7902.5,19914.3,Late departure and uncomfortable waiting experience.,3.1
+PK-756,2026-02-23,February,Monday,Toronto,Islamabad,International,Boeing 777,Clear,552,257,390,65.9,1222,314054,0,No Delay,On-Time,67088.8,169063.8,"Average service, nothing special.",4.9
+PK-757,2025-12-12,December,Friday,Jeddah,Riyadh,International,Boeing 737,Storm,271,134,160,83.75,288,38592,86,Severe,Delayed,10680.9,26915.9,"Disappointing delay, missed my connecting plans.",1.7
+PK-758,2025-02-09,February,Sunday,Multan,Islamabad,Domestic,Airbus A320,Cloudy,107,122,180,67.78,233,28426,63,Moderate,Delayed,4885.0,12310.2,Flight operated as scheduled.,3.1
+PK-759,2025-06-07,June,Saturday,Peshawar,Dubai,International,Boeing 777,Cloudy,152,347,390,88.97,427,148169,19,Minor,Delayed,16530.4,41656.6,Quick boarding and pleasant service throughout.,3.6
+PK-760,2025-04-07,April,Monday,Peshawar,Dubai,International,Boeing 737,Fog,182,100,160,62.5,529,52900,107,Severe,Delayed,7740.9,19507.1,Flight was delayed and boarding was slow and frustrating.,2.5
+PK-761,2026-02-06,February,Friday,Karachi,Peshawar,Domestic,Airbus A320,Rain,58,135,180,75.0,258,34830,35,Moderate,Delayed,2421.1,6101.2,Slow baggage handling and delayed arrival.,2.8
+PK-762,2025-01-20,January,Monday,Doha,Riyadh,International,Boeing 777,Clear,255,338,390,86.67,356,120328,0,No Delay,On-Time,29084.2,73292.2,Flight operated as scheduled.,4.2
+PK-763,2025-04-21,April,Monday,Islamabad,Lahore,Domestic,Airbus A320,Cloudy,129,130,180,72.22,141,18330,49,Moderate,Delayed,5470.8,13786.4,Flight was delayed and boarding was slow and frustrating.,2.1
+PK-764,2025-11-23,November,Sunday,Dubai,Quetta,International,Airbus A320,Cloudy,215,142,180,78.89,316,44872,25,Minor,Delayed,9827.6,24765.6,"Great experience, clean cabin and comfortable seats.",3.7
+PK-765,2026-01-15,January,Thursday,Toronto,Doha,International,Boeing 777,Cloudy,528,253,390,64.87,1421,359513,24,Minor,Delayed,58582.4,147627.6,"Smooth flight and friendly crew, arrived on time.",4.2
+PK-766,2025-10-02,October,Thursday,Toronto,Karachi,International,Airbus A320,Fog,487,148,180,82.22,954,141192,70,Moderate,Delayed,22715.2,57242.3,"Disappointing delay, missed my connecting plans.",2.2
+PK-767,2026-04-15,April,Wednesday,Quetta,Dubai,International,Boeing 737,Cloudy,282,125,160,78.12,688,86000,31,Moderate,Delayed,12064.9,30403.5,Standard flight experience.,2.9
+PK-768,2026-05-17,May,Sunday,London,Doha,International,Boeing 777,Cloudy,561,342,390,87.69,996,340632,45,Moderate,Delayed,67174.2,169279.0,Late departure and uncomfortable waiting experience.,3.0
+PK-769,2025-03-14,March,Friday,Riyadh,Dubai,International,Airbus A320,Clear,254,139,180,77.22,418,58102,11,Minor,Delayed,12010.6,30266.7,"Wonderful journey, satisfied with the overall comfort.",3.4
+PK-770,2026-06-05,June,Friday,Jeddah,Doha,International,Boeing 737,Storm,193,95,160,59.38,629,59755,59,Moderate,Delayed,7774.5,19591.7,Flight was delayed and boarding was slow and frustrating.,2.0
+PK-771,2025-12-02,December,Tuesday,Quetta,London,International,Airbus A320,Rain,478,162,180,90.0,953,154386,31,Moderate,Delayed,22263.6,56104.3,"Terrible delay due to weather, poor communication at gate.",2.0
+PK-772,2025-12-14,December,Sunday,Multan,Jeddah,International,Airbus A320,Clear,209,172,180,95.56,494,84968,0,No Delay,On-Time,8644.8,21784.9,"Great experience, clean cabin and comfortable seats.",4.1
+PK-773,2025-02-21,February,Friday,London,Karachi,International,Boeing 777,Clear,530,275,390,70.51,921,253275,25,Minor,Delayed,56196.2,141614.4,Quick boarding and pleasant service throughout.,3.8
+PK-774,2025-12-06,December,Saturday,Quetta,Islamabad,Domestic,Airbus A320,Clear,104,141,180,78.33,218,30738,17,Minor,Delayed,4634.1,11677.9,"Wonderful journey, satisfied with the overall comfort.",4.0
+PK-775,2026-02-01,February,Sunday,Lahore,Quetta,Domestic,Airbus A320,Rain,114,105,180,58.33,213,22365,30,Moderate,Delayed,4886.8,12314.7,Flight was delayed and boarding was slow and frustrating.,2.1
+PK-776,2025-11-14,November,Friday,Peshawar,Karachi,Domestic,Boeing 737,Cloudy,67,155,160,96.88,149,23095,21,Minor,Delayed,2890.3,7283.6,"Terrible delay due to weather, poor communication at gate.",3.8
+PK-777,2025-02-16,February,Sunday,Quetta,Riyadh,International,Boeing 777,Clear,284,302,390,77.44,375,113250,16,Minor,Delayed,30756.8,77507.1,"Wonderful journey, satisfied with the overall comfort.",4.0
+PK-778,2025-10-13,October,Monday,Riyadh,Jeddah,International,Boeing 737,Fog,160,160,160,100.0,348,55680,41,Moderate,Delayed,6527.2,16448.5,Standard flight experience.,2.2
+PK-779,2026-05-27,May,Wednesday,Jeddah,Peshawar,International,Boeing 777,Cloudy,210,321,390,82.31,558,179118,65,Moderate,Delayed,25648.1,64633.2,Flight was delayed and boarding was slow and frustrating.,2.4
+PK-780,2026-01-30,January,Friday,Peshawar,Quetta,Domestic,Boeing 737,Cloudy,115,138,160,86.25,258,35604,0,No Delay,On-Time,4792.2,12076.3,"Great experience, clean cabin and comfortable seats.",4.8
+PK-781,2025-03-17,March,Monday,London,Quetta,International,Airbus A320,Clear,595,134,180,74.44,1231,164954,0,No Delay,On-Time,26417.4,66571.8,Quick boarding and pleasant service throughout.,4.5
+PK-782,2026-06-09,June,Tuesday,Multan,Toronto,International,Airbus A320,Cloudy,556,135,180,75.0,1016,137160,19,Minor,Delayed,24587.6,61960.8,"Great experience, clean cabin and comfortable seats.",4.2
+PK-783,2026-06-08,June,Monday,Lahore,London,International,Boeing 777,Fog,545,182,390,46.67,680,123760,55,Moderate,Delayed,66090.3,166547.6,Standard flight experience.,2.6
+PK-784,2025-04-03,April,Thursday,Karachi,Multan,Domestic,Airbus A320,Clear,60,135,180,75.0,114,15390,0,No Delay,On-Time,2443.4,6157.4,"Great experience, clean cabin and comfortable seats.",4.5
+PK-785,2026-03-14,March,Saturday,Riyadh,Doha,International,Boeing 737,Rain,262,145,160,90.62,609,88305,36,Moderate,Delayed,11843.8,29846.4,"Average service, nothing special.",3.3
+PK-786,2025-08-11,August,Monday,Quetta,Peshawar,Domestic,Airbus A320,Clear,65,138,180,76.67,158,21804,0,No Delay,On-Time,2674.6,6740.0,Quick boarding and pleasant service throughout.,4.4
+PK-787,2025-11-21,November,Friday,Doha,Riyadh,International,Boeing 777,Clear,213,298,390,76.41,345,102810,0,No Delay,On-Time,26101.8,65776.5,"Smooth flight and friendly crew, arrived on time.",3.9
+PK-788,2025-09-01,September,Monday,Quetta,Riyadh,International,Boeing 777,Clear,189,337,390,86.41,450,151650,73,Moderate,Delayed,22051.7,55570.3,Standard flight experience.,3.0
+PK-789,2026-03-04,March,Wednesday,Peshawar,Karachi,Domestic,Airbus A320,Clear,117,153,180,85.0,182,27846,23,Minor,Delayed,5216.4,13145.3,Flight was delayed and boarding was slow and frustrating.,3.7
+PK-790,2026-06-29,June,Monday,Dubai,Quetta,International,Boeing 737,Clear,157,105,160,65.62,512,53760,0,No Delay,On-Time,6468.1,16299.6,"Wonderful journey, satisfied with the overall comfort.",3.9
+PK-791,2026-03-11,March,Wednesday,Doha,Dubai,International,Boeing 737,Rain,241,122,160,76.25,303,36966,45,Moderate,Delayed,10682.8,26920.7,"Disappointing delay, missed my connecting plans.",3.1
+PK-792,2026-05-24,May,Sunday,Doha,Dubai,International,Boeing 777,Rain,177,281,390,72.05,515,144715,68,Moderate,Delayed,20536.4,51751.7,Late departure and uncomfortable waiting experience.,2.8
+PK-793,2026-06-01,June,Monday,Doha,London,International,Boeing 777,Cloudy,569,336,390,86.15,869,291984,20,Minor,Delayed,64643.1,162900.6,Flight operated as scheduled.,3.4
+PK-794,2025-02-19,February,Wednesday,Karachi,Quetta,Domestic,ATR 72,Clear,109,55,70,78.57,185,10175,0,No Delay,On-Time,1450.3,3654.8,"Smooth flight and friendly crew, arrived on time.",4.6
+PK-795,2025-05-19,May,Monday,Toronto,London,International,Boeing 737,Cloudy,758,117,160,73.12,1020,119340,35,Moderate,Delayed,29365.4,74000.8,Flight was delayed and boarding was slow and frustrating.,3.2
+PK-796,2026-01-30,January,Friday,Riyadh,Multan,International,Boeing 777,Storm,166,292,390,74.87,378,110376,80,Severe,Delayed,18058.6,45507.7,"Terrible delay due to weather, poor communication at gate.",2.4
+PK-797,2025-11-19,November,Wednesday,Toronto,Doha,International,Boeing 777,Clear,678,276,390,70.77,726,200376,0,No Delay,On-Time,72727.5,183273.3,Standard flight experience.,4.3
+PK-798,2025-01-28,January,Tuesday,Dubai,Islamabad,International,Boeing 777,Clear,198,244,390,62.56,717,174948,0,No Delay,On-Time,22434.0,56533.7,"Smooth flight and friendly crew, arrived on time.",4.1
+PK-799,2025-02-21,February,Friday,Quetta,Lahore,Domestic,ATR 72,Clear,79,57,70,81.43,131,7467,0,No Delay,On-Time,1032.6,2602.2,"Smooth flight and friendly crew, arrived on time.",4.4
+PK-800,2025-10-12,October,Sunday,Peshawar,Quetta,Domestic,Airbus A320,Cloudy,107,159,180,88.33,98,15582,21,Minor,Delayed,4844.3,12207.6,"Great experience, clean cabin and comfortable seats.",3.3
+PK-801,2025-12-03,December,Wednesday,Quetta,Multan,Domestic,ATR 72,Cloudy,92,66,70,94.29,260,17160,19,Minor,Delayed,1197.9,3018.7,"Excellent flight, very helpful staff and efficient check-in.",4.1
+PK-802,2025-04-02,April,Wednesday,Jeddah,Toronto,International,Boeing 777,Clear,741,222,390,56.92,990,219780,26,Minor,Delayed,86962.8,219146.3,"Terrible delay due to weather, poor communication at gate.",3.3
+PK-803,2025-04-04,April,Friday,Karachi,Peshawar,Domestic,ATR 72,Clear,66,68,70,97.14,248,16864,0,No Delay,On-Time,990.2,2495.3,Flight operated as scheduled.,4.4
+PK-804,2025-03-12,March,Wednesday,Jeddah,Doha,International,Airbus A320,Rain,160,175,180,97.22,479,83825,35,Moderate,Delayed,7387.4,18616.2,"Disappointing delay, missed my connecting plans.",3.0
+PK-805,2025-11-05,November,Wednesday,Jeddah,Dubai,International,Boeing 777,Fog,243,326,390,83.59,292,95192,63,Moderate,Delayed,28631.2,72150.6,Standard flight experience.,3.2
+PK-806,2025-01-05,January,Sunday,Lahore,Riyadh,International,Boeing 737,Clear,214,135,160,84.38,494,66690,17,Minor,Delayed,8643.6,21781.9,"Smooth flight and friendly crew, arrived on time.",3.3
+PK-807,2025-11-09,November,Sunday,Toronto,Quetta,International,Boeing 737,Cloudy,685,149,160,93.12,866,129034,16,Minor,Delayed,30636.8,77204.7,"Average service, nothing special.",3.4
+PK-808,2025-09-17,September,Wednesday,Peshawar,Jeddah,International,Boeing 737,Cloudy,221,125,160,78.12,512,64000,43,Moderate,Delayed,9688.8,24415.8,Flight operated as scheduled.,3.4
+PK-809,2025-09-12,September,Friday,Jeddah,Toronto,International,Boeing 777,Cloudy,642,254,390,65.13,954,242316,0,No Delay,On-Time,73560.9,185373.5,"Smooth flight and friendly crew, arrived on time.",4.5
+PK-810,2026-01-06,January,Tuesday,Lahore,Multan,Domestic,Boeing 737,Clear,76,137,160,85.62,157,21509,0,No Delay,On-Time,3138.9,7910.0,Flight operated as scheduled.,4.4
+PK-811,2025-10-13,October,Monday,Dubai,London,International,Boeing 737,Rain,498,97,160,60.62,1298,125906,41,Moderate,Delayed,20075.2,50589.5,Slow baggage handling and delayed arrival.,2.0
+PK-812,2026-02-02,February,Monday,Jeddah,London,International,Airbus A320,Rain,697,125,180,69.44,1278,159750,83,Severe,Delayed,32952.5,83040.3,Slow baggage handling and delayed arrival.,2.0
+PK-813,2026-02-22,February,Sunday,Peshawar,Islamabad,Domestic,ATR 72,Clear,99,54,70,77.14,104,5616,29,Minor,Delayed,1332.3,3357.4,"Smooth flight and friendly crew, arrived on time.",4.1
+PK-814,2026-05-18,May,Monday,Lahore,London,International,Boeing 777,Fog,619,219,390,56.15,963,210897,51,Moderate,Delayed,73954.4,186365.1,"Terrible delay due to weather, poor communication at gate.",3.4
+PK-815,2026-03-13,March,Friday,Dubai,Riyadh,International,Boeing 777,Clear,213,319,390,81.79,314,100166,12,Minor,Delayed,22823.9,57516.2,"Smooth flight and friendly crew, arrived on time.",4.0
+PK-816,2025-10-10,October,Friday,Jeddah,Islamabad,International,Boeing 777,Clear,221,331,390,84.87,435,143985,48,Moderate,Delayed,25632.0,64592.6,"Average service, nothing special.",2.8
+PK-817,2025-09-26,September,Friday,Quetta,Doha,International,Boeing 737,Clear,164,102,160,63.75,384,39168,0,No Delay,On-Time,7328.5,18467.8,"Wonderful journey, satisfied with the overall comfort.",4.1
+PK-818,2025-05-09,May,Friday,Peshawar,Islamabad,Domestic,ATR 72,Cloudy,94,44,70,62.86,121,5324,23,Minor,Delayed,1366.2,3442.8,"Great experience, clean cabin and comfortable seats.",3.3
+PK-819,2025-11-24,November,Monday,Doha,Quetta,International,Airbus A320,Storm,161,138,180,76.67,305,42090,68,Moderate,Delayed,6886.5,17354.0,Flight operated as scheduled.,3.6
+PK-820,2025-03-17,March,Monday,Peshawar,Islamabad,Domestic,Airbus A320,Clear,129,142,180,78.89,171,24282,0,No Delay,On-Time,6000.0,15120.0,Flight operated as scheduled.,4.3
+PK-821,2026-05-24,May,Sunday,Doha,Quetta,International,Airbus A320,Clear,173,139,180,77.22,292,40588,19,Minor,Delayed,7989.8,20134.3,Quick boarding and pleasant service throughout.,3.6
+PK-822,2026-04-07,April,Tuesday,Karachi,Jeddah,International,Boeing 777,Clear,259,287,390,73.59,359,103033,16,Minor,Delayed,31198.8,78621.0,"Wonderful journey, satisfied with the overall comfort.",3.2
+PK-823,2025-03-07,March,Friday,Toronto,Peshawar,International,Boeing 777,Rain,765,260,390,66.67,852,221520,51,Moderate,Delayed,89841.2,226399.8,"Average service, nothing special.",2.4
+PK-824,2026-03-06,March,Friday,Lahore,Islamabad,Domestic,Airbus A320,Cloudy,84,123,180,68.33,181,22263,17,Minor,Delayed,3855.1,9714.9,"Average service, nothing special.",3.5
+PK-825,2025-03-05,March,Wednesday,Multan,Karachi,Domestic,ATR 72,Clear,72,47,70,67.14,248,11656,0,No Delay,On-Time,937.4,2362.2,Quick boarding and pleasant service throughout.,3.9
+PK-826,2026-01-29,January,Thursday,Toronto,Doha,International,Boeing 737,Clear,493,128,160,80.0,919,117632,27,Minor,Delayed,20985.6,52883.7,Flight operated as scheduled.,4.3
+PK-827,2025-02-17,February,Monday,Riyadh,Dubai,International,Boeing 777,Cloudy,203,319,390,81.79,667,212773,56,Moderate,Delayed,21502.7,54186.8,"Terrible delay due to weather, poor communication at gate.",2.5
+PK-828,2025-09-24,September,Wednesday,Toronto,London,International,Airbus A320,Fog,712,159,180,88.33,1017,161703,45,Moderate,Delayed,31080.1,78321.9,Flight operated as scheduled.,2.5
+PK-829,2025-12-26,December,Friday,Multan,Dubai,International,Airbus A320,Rain,244,136,180,75.56,484,65824,45,Moderate,Delayed,10602.0,26717.0,"Terrible delay due to weather, poor communication at gate.",2.2
+PK-830,2026-02-02,February,Monday,Riyadh,London,International,Boeing 777,Rain,490,365,390,93.59,921,336165,37,Moderate,Delayed,57259.6,144294.2,Flight was delayed and boarding was slow and frustrating.,2.9
+PK-831,2025-08-17,August,Sunday,Toronto,London,International,Boeing 777,Storm,714,280,390,71.79,951,266280,75,Severe,Delayed,77714.9,195841.5,Slow baggage handling and delayed arrival.,1.9
+PK-832,2026-05-19,May,Tuesday,Multan,Riyadh,International,Boeing 777,Rain,158,281,390,72.05,452,127012,33,Moderate,Delayed,18270.4,46041.4,Late departure and uncomfortable waiting experience.,3.2
+PK-833,2026-02-27,February,Friday,Dubai,Islamabad,International,Boeing 737,Clear,240,99,160,61.88,324,32076,0,No Delay,On-Time,10761.1,27118.0,"Smooth flight and friendly crew, arrived on time.",4.1
+PK-834,2025-04-24,April,Thursday,London,Quetta,International,Boeing 777,Clear,567,289,390,74.1,935,270215,0,No Delay,On-Time,62707.3,158022.4,Quick boarding and pleasant service throughout.,4.6
+PK-835,2026-01-02,January,Friday,Lahore,Quetta,Domestic,Airbus A320,Cloudy,94,150,180,83.33,221,33150,0,No Delay,On-Time,4437.8,11183.3,"Wonderful journey, satisfied with the overall comfort.",4.9
+PK-836,2026-02-03,February,Tuesday,Peshawar,Jeddah,International,Boeing 777,Clear,162,305,390,78.21,432,131760,21,Minor,Delayed,20067.4,50569.8,"Average service, nothing special.",3.1
+PK-837,2025-07-02,July,Wednesday,Dubai,London,International,Boeing 777,Rain,499,284,390,72.82,1110,315240,32,Moderate,Delayed,58316.3,146957.1,Slow baggage handling and delayed arrival.,3.1
+PK-838,2026-02-08,February,Sunday,London,Doha,International,Airbus A320,Clear,503,180,180,100.0,806,145080,0,No Delay,On-Time,22216.2,55984.8,"Wonderful journey, satisfied with the overall comfort.",3.9
+PK-839,2026-05-06,May,Wednesday,Doha,Riyadh,International,Airbus A320,Storm,153,150,180,83.33,652,97800,61,Moderate,Delayed,6432.6,16210.2,"Terrible delay due to weather, poor communication at gate.",3.0
+PK-840,2026-03-23,March,Monday,Doha,Riyadh,International,Boeing 737,Cloudy,224,112,160,70.0,547,61264,0,No Delay,On-Time,9511.9,23970.0,"Excellent flight, very helpful staff and efficient check-in.",4.8
+PK-841,2026-02-21,February,Saturday,Jeddah,Karachi,International,Boeing 777,Clear,215,313,390,80.26,325,101725,110,Severe,Delayed,25124.4,63313.5,Slow baggage handling and delayed arrival.,2.4
+PK-842,2025-12-13,December,Saturday,Quetta,Doha,International,Boeing 737,Cloudy,235,130,160,81.25,282,36660,0,No Delay,On-Time,10204.4,25715.1,"Average service, nothing special.",4.8
+PK-843,2025-05-28,May,Wednesday,London,Toronto,International,Airbus A320,Clear,625,156,180,86.67,1255,195780,18,Minor,Delayed,28067.2,70729.3,Standard flight experience.,4.2
+PK-844,2026-03-11,March,Wednesday,Doha,Toronto,International,Airbus A320,Rain,745,139,180,77.22,841,116899,49,Moderate,Delayed,32215.7,81183.6,"Disappointing delay, missed my connecting plans.",3.1
+PK-845,2025-07-18,July,Friday,Jeddah,Karachi,International,Airbus A320,Storm,162,147,180,81.67,614,90258,64,Moderate,Delayed,7467.2,18817.3,"Terrible delay due to weather, poor communication at gate.",2.3
+PK-846,2025-10-18,October,Saturday,Islamabad,Multan,Domestic,Airbus A320,Clear,64,144,180,80.0,247,35568,9,Minor,Delayed,3034.0,7645.7,"Average service, nothing special.",3.9
+PK-847,2025-06-21,June,Saturday,London,Islamabad,International,Boeing 777,Cloudy,595,287,390,73.59,741,212667,0,No Delay,On-Time,67904.4,171119.1,Flight operated as scheduled.,4.7
+PK-848,2025-06-20,June,Friday,Riyadh,Lahore,International,Boeing 737,Clear,182,118,160,73.75,437,51566,0,No Delay,On-Time,7788.3,19626.5,"Wonderful journey, satisfied with the overall comfort.",4.8
+PK-849,2025-03-28,March,Friday,Islamabad,Karachi,Domestic,Airbus A320,Clear,127,158,180,87.78,216,34128,25,Minor,Delayed,5492.2,13840.3,"Excellent flight, very helpful staff and efficient check-in.",3.5
+PK-850,2026-06-09,June,Tuesday,Lahore,Toronto,International,Boeing 737,Clear,488,146,160,91.25,871,127166,0,No Delay,On-Time,21760.6,54836.7,Quick boarding and pleasant service throughout.,4.3
+PK-851,2025-03-22,March,Saturday,Doha,Toronto,International,Boeing 777,Clear,746,313,390,80.26,1424,445712,0,No Delay,On-Time,86432.6,217810.2,"Excellent flight, very helpful staff and efficient check-in.",4.9
+PK-852,2025-02-17,February,Monday,Islamabad,Karachi,Domestic,Airbus A320,Clear,109,175,180,97.22,191,33425,0,No Delay,On-Time,4615.1,11630.1,"Smooth flight and friendly crew, arrived on time.",4.0
+PK-853,2026-05-27,May,Wednesday,Karachi,Doha,International,Boeing 737,Clear,283,135,160,84.38,313,42255,0,No Delay,On-Time,11203.8,28233.6,"Excellent flight, very helpful staff and efficient check-in.",4.6
+PK-854,2025-10-31,October,Friday,Dubai,Multan,International,Boeing 777,Fog,249,277,390,71.03,672,186144,67,Moderate,Delayed,26763.3,67443.5,"Disappointing delay, missed my connecting plans.",3.5
+PK-855,2025-08-28,August,Thursday,London,Multan,International,Boeing 777,Fog,541,279,390,71.54,1348,376092,102,Severe,Delayed,58690.1,147899.1,Late departure and uncomfortable waiting experience.,1.7
+PK-856,2026-02-07,February,Saturday,Quetta,Peshawar,Domestic,Airbus A320,Storm,101,124,180,68.89,161,19964,64,Moderate,Delayed,4173.1,10516.2,"Average service, nothing special.",2.1
+PK-857,2025-07-29,July,Tuesday,Lahore,Dubai,International,Airbus A320,Clear,181,111,180,61.67,352,39072,38,Moderate,Delayed,8416.9,21210.6,Flight was delayed and boarding was slow and frustrating.,2.5
+PK-858,2025-03-11,March,Tuesday,Doha,Toronto,International,Boeing 777,Clear,758,328,390,84.1,1079,353912,13,Minor,Delayed,87384.3,220208.4,"Smooth flight and friendly crew, arrived on time.",3.8
+PK-859,2026-02-03,February,Tuesday,Toronto,Riyadh,International,Airbus A320,Rain,640,118,180,65.56,1298,153164,32,Moderate,Delayed,28588.0,72041.8,"Average service, nothing special.",2.3
+PK-860,2025-04-07,April,Monday,Lahore,London,International,Boeing 737,Clear,511,108,160,67.5,727,78516,45,Moderate,Delayed,20716.0,52204.3,"Disappointing delay, missed my connecting plans.",3.6
+PK-861,2025-10-29,October,Wednesday,Islamabad,Dubai,International,Boeing 737,Fog,172,116,160,72.5,719,83404,37,Moderate,Delayed,7473.1,18832.2,Flight operated as scheduled.,2.7
+PK-862,2026-06-03,June,Wednesday,Toronto,Karachi,International,Boeing 737,Fog,473,126,160,78.75,828,104328,52,Moderate,Delayed,20879.8,52617.1,Standard flight experience.,3.0
+PK-863,2026-05-27,May,Wednesday,Karachi,Riyadh,International,Boeing 737,Cloudy,239,157,160,98.12,534,83838,0,No Delay,On-Time,9739.5,24543.5,"Excellent flight, very helpful staff and efficient check-in.",4.5
+PK-864,2025-07-16,July,Wednesday,Jeddah,Toronto,International,Boeing 737,Rain,611,160,160,100.0,1234,197440,41,Moderate,Delayed,26290.7,66252.6,Standard flight experience.,3.4
+PK-865,2026-03-03,March,Tuesday,Karachi,Doha,International,Airbus A320,Clear,283,132,180,73.33,573,75636,0,No Delay,On-Time,12647.4,31871.4,"Great experience, clean cabin and comfortable seats.",4.8
+PK-866,2025-12-01,December,Monday,Quetta,Peshawar,Domestic,Airbus A320,Cloudy,83,123,180,68.33,163,20049,0,No Delay,On-Time,3520.3,8871.2,Quick boarding and pleasant service throughout.,4.4
+PK-867,2025-09-19,September,Friday,London,Islamabad,International,Boeing 737,Clear,751,115,160,71.88,785,90275,0,No Delay,On-Time,30352.6,76488.6,"Average service, nothing special.",4.0
+PK-868,2025-03-18,March,Tuesday,Lahore,Karachi,Domestic,Boeing 737,Rain,88,111,160,69.38,279,30969,35,Moderate,Delayed,3931.9,9908.4,Standard flight experience.,3.1
+PK-869,2025-07-25,July,Friday,Dubai,Multan,International,Boeing 737,Clear,153,108,160,67.5,522,56376,39,Moderate,Delayed,6459.4,16277.7,Standard flight experience.,3.4
+PK-870,2025-12-22,December,Monday,Jeddah,Dubai,International,Boeing 737,Cloudy,168,116,160,72.5,537,62292,25,Minor,Delayed,7279.9,18345.3,"Smooth flight and friendly crew, arrived on time.",3.9
+PK-871,2026-06-23,June,Tuesday,London,Toronto,International,Airbus A320,Clear,563,120,180,66.67,1358,162960,0,No Delay,On-Time,23451.6,59098.0,"Smooth flight and friendly crew, arrived on time.",4.1
+PK-872,2025-01-03,January,Friday,Dubai,Riyadh,International,Boeing 777,Clear,250,224,390,57.44,436,97664,0,No Delay,On-Time,26850.8,67664.0,Standard flight experience.,4.2
+PK-873,2026-01-27,January,Tuesday,Karachi,Riyadh,International,Boeing 737,Clear,284,128,160,80.0,414,52992,0,No Delay,On-Time,12780.2,32206.1,"Average service, nothing special.",4.6
+PK-874,2026-04-08,April,Wednesday,Peshawar,Toronto,International,Boeing 737,Cloudy,747,116,160,72.5,894,103704,0,No Delay,On-Time,29428.2,74159.1,Quick boarding and pleasant service throughout.,4.6
+PK-875,2026-06-04,June,Thursday,London,Doha,International,Airbus A320,Fog,541,152,180,84.44,1158,176016,80,Severe,Delayed,23124.4,58273.5,"Disappointing delay, missed my connecting plans.",2.5
+PK-876,2025-08-20,August,Wednesday,Karachi,Quetta,Domestic,ATR 72,Clear,58,54,70,77.14,173,9342,98,Severe,Delayed,751.8,1894.5,Late departure and uncomfortable waiting experience.,2.0
+PK-877,2025-03-06,March,Thursday,Toronto,Lahore,International,Airbus A320,Clear,762,115,180,63.89,821,94415,0,No Delay,On-Time,35688.4,89934.8,Quick boarding and pleasant service throughout.,3.8
+PK-878,2025-05-28,May,Wednesday,Riyadh,Quetta,International,Airbus A320,Clear,245,158,180,87.78,649,102542,0,No Delay,On-Time,10873.9,27402.2,"Smooth flight and friendly crew, arrived on time.",5.0
+PK-879,2026-04-10,April,Friday,Lahore,Riyadh,International,Boeing 737,Fog,236,91,160,56.88,277,25207,60,Moderate,Delayed,10405.5,26221.9,Late departure and uncomfortable waiting experience.,2.5
+PK-880,2026-04-25,April,Saturday,Dubai,Jeddah,International,Boeing 737,Storm,206,101,160,63.12,535,54035,72,Moderate,Delayed,8669.5,21847.1,Flight was delayed and boarding was slow and frustrating.,3.2
+PK-881,2025-12-14,December,Sunday,Toronto,Lahore,International,Airbus A320,Rain,462,111,180,61.67,1276,141636,30,Moderate,Delayed,20874.2,52603.0,Flight operated as scheduled.,3.3
+PK-882,2025-03-09,March,Sunday,Quetta,Peshawar,Domestic,Airbus A320,Fog,68,120,180,66.67,227,27240,43,Moderate,Delayed,3107.8,7831.7,Flight operated as scheduled.,2.1
+PK-883,2025-03-08,March,Saturday,Multan,Lahore,Domestic,Boeing 737,Fog,126,122,160,76.25,271,33062,42,Moderate,Delayed,5463.0,13766.8,Flight was delayed and boarding was slow and frustrating.,2.2
+PK-884,2025-09-19,September,Friday,Jeddah,Karachi,International,Boeing 737,Cloudy,260,97,160,60.62,696,67512,29,Minor,Delayed,10100.4,25453.0,"Average service, nothing special.",4.0
+PK-885,2025-11-18,November,Tuesday,Jeddah,Karachi,International,Airbus A320,Clear,185,124,180,68.89,417,51708,0,No Delay,On-Time,8556.5,21562.4,"Excellent flight, very helpful staff and efficient check-in.",4.4
+PK-886,2025-01-18,January,Saturday,Toronto,Karachi,International,Airbus A320,Rain,510,144,180,80.0,1259,181296,67,Moderate,Delayed,21156.0,53313.1,"Terrible delay due to weather, poor communication at gate.",3.0
+PK-887,2026-01-10,January,Saturday,Toronto,Doha,International,Airbus A320,Rain,757,159,180,88.33,1134,180306,60,Moderate,Delayed,34014.2,85715.8,"Disappointing delay, missed my connecting plans.",2.3
+PK-888,2025-10-25,October,Saturday,Riyadh,Toronto,International,Boeing 737,Cloudy,558,121,160,75.62,1024,123904,65,Moderate,Delayed,25174.6,63440.0,"Disappointing delay, missed my connecting plans.",3.1
+PK-889,2025-01-07,January,Tuesday,Toronto,Dubai,International,Boeing 777,Fog,593,227,390,58.21,1283,291241,51,Moderate,Delayed,70085.0,176614.2,Flight was delayed and boarding was slow and frustrating.,2.1
+PK-890,2025-02-22,February,Saturday,Karachi,Multan,Domestic,Airbus A320,Clear,126,124,180,68.89,132,16368,10,Minor,Delayed,5382.4,13563.6,Quick boarding and pleasant service throughout.,3.2
+PK-891,2025-09-06,September,Saturday,Dubai,Karachi,International,Boeing 737,Clear,223,121,160,75.62,685,82885,16,Minor,Delayed,8887.9,22397.5,"Average service, nothing special.",3.9
+PK-892,2026-01-30,January,Friday,Karachi,Multan,Domestic,Boeing 737,Clear,109,116,160,72.5,170,19720,72,Moderate,Delayed,4244.9,10697.1,"Average service, nothing special.",2.7
+PK-893,2026-03-27,March,Friday,Riyadh,Quetta,International,Boeing 777,Clear,177,390,390,100.0,378,147420,0,No Delay,On-Time,20007.1,50417.9,"Smooth flight and friendly crew, arrived on time.",4.1
+PK-894,2025-08-24,August,Sunday,Toronto,Dubai,International,Airbus A320,Clear,706,112,180,62.22,1173,131376,26,Minor,Delayed,29776.3,75036.3,Standard flight experience.,3.6
+PK-895,2025-06-11,June,Wednesday,Jeddah,Islamabad,International,Boeing 737,Cloudy,162,138,160,86.25,510,70380,30,Moderate,Delayed,7251.3,18273.3,Slow baggage handling and delayed arrival.,2.9
+PK-896,2026-06-13,June,Saturday,London,Doha,International,Airbus A320,Fog,633,133,180,73.89,1299,172767,57,Moderate,Delayed,29647.1,74710.7,Flight was delayed and boarding was slow and frustrating.,2.2
+PK-897,2025-09-08,September,Monday,London,Multan,International,Airbus A320,Clear,449,149,180,82.78,1013,150937,0,No Delay,On-Time,18980.6,47831.1,"Wonderful journey, satisfied with the overall comfort.",4.6
+PK-898,2025-06-22,June,Sunday,Peshawar,Karachi,Domestic,Boeing 737,Storm,64,141,160,88.12,161,22701,60,Moderate,Delayed,2495.4,6288.4,Standard flight experience.,3.1
+PK-899,2025-08-30,August,Saturday,Toronto,Riyadh,International,Airbus A320,Clear,585,163,180,90.56,992,161696,0,No Delay,On-Time,26824.5,67597.7,"Average service, nothing special.",4.4
